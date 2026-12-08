@@ -1,5 +1,5 @@
 /* BOZP Audit – Stanislav Frýželka. Independent, path-scoped offline cache. */
-const CACHE = 'bozp-stanislav-offline-v8-facility-assessment';
+const CACHE = 'bozp-stanislav-offline-v9-facility-professional';
 const APP = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', APP).href;
 const ASSETS = [
@@ -19,13 +19,13 @@ const ASSETS = [
   "deficiency-catalog-v22-37.js",
   "deficiency-register-v22-35.js",
   "pifox-library-nav.js",
-  "pifox-facility-data.js?v=4",
-  "pifox-building-audits.js?v=4",
-  "pifox-facility-audit.js?v=4"
+  "pifox-facility-data.js?v=5",
+  "pifox-building-audits.js?v=5",
+  "pifox-facility-audit.js?v=5"
 ].map(path => new URL(path, APP).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(async cache => {
-    const required = [INDEX, ...ASSETS.filter(url => /pifox-(facility-data|building-audits|facility-audit)\.js\?v=4$/.test(url))];
+    const required = [INDEX, ...ASSETS.filter(url => /pifox-(facility-data|building-audits|facility-audit)\.js\?v=5$/.test(url))];
     await cache.addAll(required);
     await Promise.allSettled(ASSETS.filter(url => !required.includes(url)).map(url => cache.add(url)));
   }).then(() => self.skipWaiting()));
