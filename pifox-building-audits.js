@@ -89,7 +89,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "measure": "Zabezpečiť oboznámenie a overenie znalostí.",
             "law": "124/2006",
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
-            "expert": "Bezpečnostný technik"
+            "expert": "Bezpečnostný technik",
+            "legalHint": "Zákon č. 124/2006 Z. z., § 7 ods. 1 až 3 – oboznamovanie zamestnancov."
           },
           {
             "id": "BOZP.02.02",
@@ -100,7 +101,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "measure": "Doplniť školenia a sledovanie termínov.",
             "law": "124/2006",
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
-            "expert": "Bezpečnostný technik"
+            "expert": "Bezpečnostný technik",
+            "legalHint": "Zákon č. 124/2006 Z. z., § 7 ods. 5 – pravidelnosť opakovaného oboznamovania."
           },
           {
             "id": "BOZP.02.03",
@@ -111,7 +113,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "measure": "Doplniť oboznámenie podľa funkcie.",
             "law": "124/2006",
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
-            "expert": "Bezpečnostný technik"
+            "expert": "Bezpečnostný technik",
+            "legalHint": "Zákon č. 124/2006 Z. z., § 7 – oboznamovanie primerané vykonávanej práci."
           },
           {
             "id": "BOZP.02.04",
@@ -368,7 +371,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
             "originalText": "Posúdenie rizík pokrýva prevádzku a údržbu budovy",
             "check": "Dokument pokrýva konkrétne práce, miesta, osoby a preventívne opatrenia.",
-            "deficiency": "Riziká práce na streche alebo v strojovni chýbajú."
+            "deficiency": "Riziká práce na streche alebo v strojovni chýbajú.",
+            "legalHint": "Zákon č. 124/2006 Z. z., § 6 ods. 1 písm. c) – identifikácia nebezpečenstiev, posúdenie rizika a písomný dokument."
           },
           {
             "id": "3.7.02",
@@ -380,7 +384,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
             "originalText": "Pravidlá spoločných pracovísk sú dohodnuté",
             "check": "Písomná koordinácia pokrýva vzájomné riziká, informovanie a zodpovednosť.",
-            "deficiency": "Dodávateľ pracuje bez informácie o rizikách objektu."
+            "deficiency": "Dodávateľ pracuje bez informácie o rizikách objektu.",
+            "legalHint": "Zákon č. 124/2006 Z. z., § 18 – koordinácia na spoločnom pracovisku."
           },
           {
             "id": "3.7.03",
@@ -823,7 +828,7 @@ window.PIFOX_BUILDING_TEMPLATES = [
       {
         "id": "D24",
         "area": "Údržba",
-        "title": "Plán preventívnej údržby, poruchy, CAPEX"
+        "title": "Plán preventívnej údržby, história porúch, technický stav a plán obnovy"
       },
       {
         "id": "B01",
@@ -1197,7 +1202,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
             "originalText": "Únikové cesty a východy sú trvale voľné",
             "check": "Celá určená trasa je priechodná a bez uloženého materiálu alebo blokovania.",
-            "deficiency": "Skrinka pred únikovým východom."
+            "deficiency": "Skrinka pred únikovým východom.",
+            "legalHint": "Zákon č. 314/2001 Z. z., § 5 – trvalá priechodnosť únikových a zásahových ciest; na pracovisku aj NV SR č. 391/2006 Z. z., príslušná príloha."
           },
           {
             "id": "3.4.06",
@@ -1341,7 +1347,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
             "originalText": "Prístupové komunikácie a nástupné plochy HaZZ sú voľné",
             "check": "Trasy a plochy zodpovedajú PBS a nie sú blokované vozidlami či prekážkami.",
-            "deficiency": "Parkovanie na vyhradenej nástupnej ploche."
+            "deficiency": "Parkovanie na vyhradenej nástupnej ploche.",
+            "legalHint": "Zákon č. 314/2001 Z. z., § 5 – voľné zásahové cesty, nástupné plochy a prístup k nim."
           },
           {
             "id": "3.4.18",
@@ -1365,7 +1372,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
             "originalText": "Preventívne protipožiarne prehliadky a nápravy sú evidované",
             "check": "Prehliadky majú správny rozsah, termíny a zdokumentované uzatvorenie nálezov.",
-            "deficiency": "Opakovaný nález bez nápravného opatrenia."
+            "deficiency": "Opakovaný nález bez nápravného opatrenia.",
+            "legalHint": "Zákon č. 314/2001 Z. z., § 4 – preventívne protipožiarne prehliadky a odstraňovanie zistených nedostatkov."
           },
           {
             "id": "3.4.20",
@@ -1659,7 +1667,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
             "originalText": "Únikové cesty a východy sú trvale voľné",
             "check": "Celá určená trasa je priechodná a bez uloženého materiálu alebo blokovania.",
-            "deficiency": "Skrinka pred únikovým východom."
+            "deficiency": "Skrinka pred únikovým východom.",
+            "legalHint": "Zákon č. 314/2001 Z. z., § 5 – trvalá priechodnosť únikových a zásahových ciest; na pracovisku aj NV SR č. 391/2006 Z. z., príslušná príloha."
           },
           {
             "id": "3.4.06",
@@ -1731,7 +1740,8 @@ window.PIFOX_BUILDING_TEMPLATES = [
             "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
             "originalText": "Prístupové komunikácie a nástupné plochy HaZZ sú voľné",
             "check": "Trasy a plochy zodpovedajú PBS a nie sú blokované vozidlami či prekážkami.",
-            "deficiency": "Parkovanie na vyhradenej nástupnej ploche."
+            "deficiency": "Parkovanie na vyhradenej nástupnej ploche.",
+            "legalHint": "Zákon č. 314/2001 Z. z., § 5 – voľné zásahové cesty, nástupné plochy a prístup k nim."
           },
           {
             "id": "3.4.20",
