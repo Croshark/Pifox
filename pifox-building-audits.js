@@ -801,6 +801,11 @@ window.PIFOX_BUILDING_TEMPLATES = [
         "title": "Jednopólové schémy, vonkajšie vplyvy, revízne správy EZ a LPS"
       },
       {
+        "id": "D09",
+        "area": "VTZ",
+        "title": "Register VTZ, štítky, návody, OPaOS, úradné skúšky"
+      },
+      {
         "id": "D13",
         "area": "BOZP",
         "title": "Posúdenie rizík, dohody spoločných pracovísk, školenia"
@@ -811,21 +816,6 @@ window.PIFOX_BUILDING_TEMPLATES = [
         "title": "Merania faktorov práce, sťažnosti, upratovanie"
       },
       {
-        "id": "D15",
-        "area": "Energetika",
-        "title": "Energetický certifikát, audit ak sa vyžaduje, spotreby 12–36 mesiacov"
-      },
-      {
-        "id": "D16",
-        "area": "Energetika",
-        "title": "BMS dokumentácia, trendy, alarmy"
-      },
-      {
-        "id": "D17",
-        "area": "Voda",
-        "title": "Schémy vody, kanalizácie, odvodnenia, povolenia a servis"
-      },
-      {
         "id": "D22",
         "area": "Dodávatelia",
         "title": "Servisné zmluvy, oprávnenia, povolenia prác"
@@ -834,6 +824,36 @@ window.PIFOX_BUILDING_TEMPLATES = [
         "id": "D24",
         "area": "Údržba",
         "title": "Plán preventívnej údržby, poruchy, CAPEX"
+      },
+      {
+        "id": "B01",
+        "area": "BOZP",
+        "title": "Doklady BTS, zodpovednosti vedúcich a vnútorné predpisy"
+      },
+      {
+        "id": "B02",
+        "area": "BOZP",
+        "title": "Matica oboznamovania BOZP, odborná spôsobilosť a poverenia"
+      },
+      {
+        "id": "B03",
+        "area": "PZS",
+        "title": "Posudky o riziku, kategorizácia prác a evidencia zdravotnej spôsobilosti bez diagnóz"
+      },
+      {
+        "id": "B04",
+        "area": "OOPP",
+        "title": "Zoznam poskytovaných OOPP a doklady o výdaji, výmene a oboznámení"
+      },
+      {
+        "id": "B05",
+        "area": "Úrazy a prvá pomoc",
+        "title": "Evidencia úrazov, opatrenia, postupy pri ohrození a školenia prvej pomoci"
+      },
+      {
+        "id": "B06",
+        "area": "Ergonómia",
+        "title": "Posúdenie pracovísk so zobrazovacími jednotkami a organizácia práce"
       }
     ]
   },
@@ -1507,11 +1527,6 @@ window.PIFOX_BUILDING_TEMPLATES = [
         "title": "Matica požiarnej logiky, koordinované skúšky, požiarna kniha"
       },
       {
-        "id": "D09",
-        "area": "VTZ",
-        "title": "Register VTZ, štítky, návody, OPaOS, úradné skúšky"
-      },
-      {
         "id": "D21",
         "area": "Komíny",
         "title": "Potvrdenia o kontrolách a čistení, doklady o preskúšaní"
@@ -1520,6 +1535,31 @@ window.PIFOX_BUILDING_TEMPLATES = [
         "id": "D25",
         "area": "Doplnkové",
         "title": "Doklady FVE, batérie, gastro, fasádne zariadenia podľa existencie"
+      },
+      {
+        "id": "P01",
+        "area": "PO",
+        "title": "Doklad odbornej spôsobilosti TPO a zmluva o zabezpečení činností"
+      },
+      {
+        "id": "P02",
+        "area": "PO",
+        "title": "Požiarne poplachové smernice, požiarne poriadky, evakuačné plány, požiarna kniha"
+      },
+      {
+        "id": "P03",
+        "area": "PO",
+        "title": "Školenia PO, odborná príprava hliadok a cvičné požiarne poplachy podľa uplatniteľnosti"
+      },
+      {
+        "id": "P04",
+        "area": "PO",
+        "title": "Evidencia horľavých kvapalín, KBÚ, práce so zvýšeným nebezpečenstvom a protipožiarne opatrenia"
+      },
+      {
+        "id": "P05",
+        "area": "PO",
+        "title": "Protokoly štátneho požiarneho dozoru a doklady o splnení opatrení"
       }
     ]
   },
