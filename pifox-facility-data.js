@@ -1,4 +1,4 @@
-/* PIFOX facility audit: exact source workbook criteria. */
+/* PIFOX facility audit: workbook criteria with field guidance. Stable IDs. */
 window.PIFOX_FACILITY_TEMPLATE = {
   "id": "pifox-facility-360-v1",
   "name": "FACILITY AUDIT 360° – Komplexný audit administratívnej budovy",
@@ -10,75 +10,99 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.1.01",
-          "text": "Vlastník, správca a prevádzkovatelia sú jednoznačne identifikovaní",
+          "text": "Je jasné, kto je vlastník, správca a prevádzkovateľ budovy?",
           "evidence": "Zmluvy, organizačná schéma",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Určiť zodpovedné subjekty a kontakty.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Vlastník, správca a prevádzkovatelia sú jednoznačne identifikovaní",
+          "check": "Každý subjekt a jeho kompetencie sú doložené vrátane kontaktných osôb.",
+          "deficiency": "Nie je jasné, kto zabezpečuje revízie spoločných zariadení."
         },
         {
           "id": "3.1.02",
-          "text": "Rozhranie povinností vlastníka a nájomcov je písomne upravené",
+          "text": "Sú povinnosti vlastníka a nájomcov písomne rozdelené?",
           "evidence": "Nájomné a servisné zmluvy",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Doplniť maticu zodpovedností vrátane spoločných priestorov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Rozhranie povinností vlastníka a nájomcov je písomne upravené",
+          "check": "Zmluvy pokrývajú údržbu, kontroly a spoločné priestory bez medzier v zodpovednosti.",
+          "deficiency": "Nájomca aj správca predpokladajú, že kontrolu zabezpečí druhá strana."
         },
         {
           "id": "3.1.03",
-          "text": "Existuje aktuálny pasport budovy vrátane plôch a počtu osôb",
+          "text": "Má budova aktuálny pasport, údaje o plochách a počte osôb?",
           "evidence": "Pasport, zoznam nájomcov",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Aktualizovať pasport a kapacitné údaje.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Existuje aktuálny pasport budovy vrátane plôch a počtu osôb",
+          "check": "Údaje zodpovedajú reálnemu užívaniu a kapacite priestorov.",
+          "deficiency": "Neaktuálny zoznam nájomcov alebo nesprávne kapacitné údaje."
         },
         {
           "id": "3.1.04",
-          "text": "Je vedený register legislatívnych povinností a termínov",
+          "text": "Existuje prehľad povinných kontrol s termínmi a zodpovednými osobami?",
           "evidence": "Register, plán kontrol",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Zaviesť register s vlastníkmi úloh a upozorneniami.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Je vedený register legislatívnych povinností a termínov",
+          "check": "Každá relevantná povinnosť má určený termín a vlastníka úlohy.",
+          "deficiency": "Revízie sa sledujú iba v nesúvisiacich emailoch."
         },
         {
           "id": "3.1.05",
-          "text": "Sú dostupné rozhodnutia orgánov a podmienky užívania",
+          "text": "Sú dostupné rozhodnutia úradov a plnia sa podmienky užívania?",
           "evidence": "Rozhodnutia, protokoly",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Doplniť chýbajúce rozhodnutia a sledovať podmienky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Sú dostupné rozhodnutia orgánov a podmienky užívania",
+          "check": "Rozhodnutia sú dohľadateľné a ich podmienky sa priebežne kontrolujú.",
+          "deficiency": "Chýba kolaudačný doklad alebo doklad o splnení podmienky."
         },
         {
           "id": "3.1.06",
-          "text": "Nedostatky z kontrol sú uzatvárané s dôkazom",
+          "text": "Je náprava zistených nedostatkov preukázateľne overená?",
           "evidence": "Register nálezov, fotografie",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Prideliť zodpovednosti, termíny a overiť nápravu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Nedostatky z kontrol sú uzatvárané s dôkazom",
+          "check": "Nálezy majú termíny, zodpovednosť a doklad o účinnej náprave.",
+          "deficiency": "Nález je označený za vybavený bez dôkazu."
         },
         {
           "id": "3.1.07",
-          "text": "Zmeny nájomných priestorov podliehajú schvaľovaniu",
+          "text": "Schvaľujú sa stavebné a dispozičné zmeny nájomcov pred realizáciou?",
           "evidence": "Proces fit-out, schválenia",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Zaviesť kontrolu zmien pred realizáciou a užívaním.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Zmeny nájomných priestorov podliehajú schvaľovaniu",
+          "check": "Zmeny sa preverujú z hľadiska stavby, PO a technológií pred užívaním.",
+          "deficiency": "Priečky alebo dvere boli premiestnené bez posúdenia dopadov."
         },
         {
           "id": "3.1.08",
-          "text": "Dodávatelia majú určený rozsah, oprávnenia a reakčné časy",
+          "text": "Sú pri servisných dodávateľoch určené oprávnenia, rozsah prác a reakčné časy?",
           "evidence": "Servisné zmluvy, SLA",
           "law": "124/2006; 25/2025",
           "expert": "Facility manažér",
           "measure": "Doplniť kompetencie, rozsah a servisné reakcie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Dodávatelia majú určený rozsah, oprávnenia a reakčné časy",
+          "check": "Zmluvy a doklady pokrývajú konkrétne zariadenia a potrebnú kvalifikáciu.",
+          "deficiency": "Nie je dohodnutý zásah pri kritickej poruche."
         }
       ]
     },
@@ -87,111 +111,147 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.2.01",
-          "text": "Dokumentácia skutočného vyhotovenia zodpovedá dispozícii",
+          "text": "Zodpovedajú stavebné výkresy skutočnému usporiadaniu budovy?",
           "evidence": "Výkresy, obhliadka",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Zabezpečiť aktualizáciu dokumentácie skutočného stavu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Dokumentácia skutočného vyhotovenia zodpovedá dispozícii",
+          "check": "Pôdorysy zachytávajú aktuálne priečky, dvere a technické priestory.",
+          "deficiency": "Výkres zobrazuje už odstránenú priečku."
         },
         {
           "id": "3.2.02",
-          "text": "Účel užívania a realizované zmeny sú doložené",
+          "text": "Je povolený účel užívania budovy a jej zmien preukázaný?",
           "evidence": "Kolaudačné doklady, povolenia",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Preveriť právny stav zmien so stavebným odborníkom.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Účel užívania a realizované zmeny sú doložené",
+          "check": "Sú dostupné príslušné doklady a spôsob užívania s nimi súhlasí.",
+          "deficiency": "Sklad bol zmenený na kancelárie bez preverenia."
         },
         {
           "id": "3.2.03",
-          "text": "Nosné konštrukcie bez viditeľných porúch",
+          "text": "Sú nosné konštrukcie bez viditeľných známok poškodenia?",
           "evidence": "Obhliadka, záznam trhlín",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Pri podozrení na poruchu zabezpečiť statické posúdenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Nosné konštrukcie bez viditeľných porúch",
+          "check": "V kontrolovanej vzorke nie sú zistené podozrivé trhliny, deformácie ani odlupovanie; podozrenie je odborne posúdené.",
+          "deficiency": "Rozširujúca sa trhlina, odkrytá výstuž alebo deformácia nosníka."
         },
         {
           "id": "3.2.04",
-          "text": "Fasáda, obklady a kotvenia bez uvoľnených prvkov",
+          "text": "Sú fasádne obklady, prvky a ich viditeľné kotvenia bezpečné?",
           "evidence": "Vizuálna kontrola, servis",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Zabezpečiť nebezpečný priestor a odbornú kontrolu fasády.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Fasáda, obklady a kotvenia bez uvoľnených prvkov",
+          "check": "Nie sú viditeľné uvoľnené časti a dostupné servisné doklady neuvádzajú nevyriešenú poruchu.",
+          "deficiency": "Uvoľnený obklad nad vstupom."
         },
         {
           "id": "3.2.05",
-          "text": "Strecha a hydroizolácia bez známok zatekania",
+          "text": "Je strecha bez viditeľného zatekania a poškodenia hydroizolácie?",
           "evidence": "Strešné prehliadky, fotografie",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Lokalizovať poruchy a opraviť hydroizoláciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Strecha a hydroizolácia bez známok zatekania",
+          "check": "Obhliadka a história údržby nevykazujú neodstránené netesnosti.",
+          "deficiency": "Mokré mapy na strope alebo poškodená strešná fólia."
         },
         {
           "id": "3.2.06",
-          "text": "Atiky, zábradlia a ochrana pred pádom sú bez porúch",
+          "text": "Sú atiky, zábradlia a prvky ochrany pred pádom nepoškodené?",
           "evidence": "Obhliadka, projekt",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Zabezpečiť poškodené miesta a obnoviť ochranné prvky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Atiky, zábradlia a ochrana pred pádom sú bez porúch",
+          "check": "Prvky sú prítomné, pevné a bez zjavnej poruchy; súlad s projektom je doložený.",
+          "deficiency": "Chýbajúca výplň zábradlia alebo uvoľnený stĺpik."
         },
         {
           "id": "3.2.07",
-          "text": "Okná, zasklenie a dvere sú v bezpečnom stave",
+          "text": "Sú okná, presklenia a dvere v bezpečnom stave?",
           "evidence": "Obhliadka, servisné doklady",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Opraviť poškodenie a preveriť bezpečnosť zasklenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Okná, zasklenie a dvere sú v bezpečnom stave",
+          "check": "Zasklenie a kovania sú nepoškodené a používanie neohrozuje osoby.",
+          "deficiency": "Prasknuté sklo alebo nefunkčné kovanie."
         },
         {
           "id": "3.2.08",
-          "text": "Podlahy, schody a povrchy sú bezpečné",
+          "text": "Sú podlahy, schody a povrchy bezpečné na chôdzu?",
           "evidence": "Obhliadka po podlažiach",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Odstrániť nerovnosti, klzké miesta a poškodenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Podlahy, schody a povrchy sú bezpečné",
+          "check": "Nie sú zistené nebezpečné nerovnosti, klzké miesta ani uvoľnené hrany.",
+          "deficiency": "Vyvýšená dlaždica alebo poškodený nášľap."
         },
         {
           "id": "3.2.09",
-          "text": "Podzemné priestory bez závažného priesaku a vlhkosti",
+          "text": "Sú podzemné priestory bez závažného priesaku a vlhkosti?",
           "evidence": "Obhliadka, záznamy",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Identifikovať zdroj vlhkosti a sanovať.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Podzemné priestory bez závažného priesaku a vlhkosti",
+          "check": "Nie sú viditeľné závažné priesaky ani nevyriešené poškodenia vlhkosťou.",
+          "deficiency": "Stojatá voda alebo vlhkosť pri elektroinštalácii."
         },
         {
           "id": "3.2.10",
-          "text": "Dilatácie, prestupy a stavebné uzávery sú funkčné",
+          "text": "Sú dilatácie, stavebné prestupy a uzávery nepoškodené?",
           "evidence": "Obhliadka, projekt",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Opraviť poruchy podľa projektového riešenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Dilatácie, prestupy a stavebné uzávery sú funkčné",
+          "check": "Viditeľné prvky zodpovedajú projektovému riešeniu a plnia určený účel.",
+          "deficiency": "Otvorená dilatačná škára alebo poškodený stavebný uzáver."
         },
         {
           "id": "3.2.11",
-          "text": "Prístup na strechu a servisné plochy je bezpečný",
+          "text": "Je prístup na strechu a servisné plochy bezpečný?",
           "evidence": "Prístupový režim, ochranné prvky",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Doplniť bezpečný prístup a ochranu proti pádu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Prístup na strechu a servisné plochy je bezpečný",
+          "check": "Prístup je riadený, vhodný na činnosť a riziko pádu je zabezpečené.",
+          "deficiency": "Nechránený okraj pri servisnej trase."
         },
         {
           "id": "3.2.12",
-          "text": "Plán údržby stavebných konštrukcií zohľadňuje ich stav",
+          "text": "Zohľadňuje plán stavebnej údržby aktuálny stav konštrukcií?",
           "evidence": "Plán údržby, história opráv",
           "law": "25/2025; projekt stavby",
           "expert": "Stavebný špecialista / statik",
           "measure": "Stanoviť intervaly odborných prehliadok a obnovy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/",
+          "originalText": "Plán údržby stavebných konštrukcií zohľadňuje ich stav",
+          "check": "Zistené poruchy, odborné prehliadky a plán opráv sú evidované.",
+          "deficiency": "Známa porucha fasády nie je v pláne opráv."
         }
       ]
     },
@@ -200,129 +260,171 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.3.01",
-          "text": "Evidencia elektrických zariadení a rozvádzačov je úplná",
+          "text": "Sú všetky relevantné elektrické zariadenia a rozvádzače evidované?",
           "evidence": "Register EZ, štítky",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zaradiť všetky zariadenia a určiť rozsah kontrol.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Evidencia elektrických zariadení a rozvádzačov je úplná",
+          "check": "Register sa zhoduje so štítkami a identifikuje rozsah potrebných kontrol.",
+          "deficiency": "Rozvádzač na podlaží nie je v registri."
         },
         {
           "id": "3.3.02",
-          "text": "Dokumentácia rozvodov a jednopólové schémy sú aktuálne",
+          "text": "Sú elektrické schémy aktuálne a zodpovedajú zapojeniu?",
           "evidence": "Schémy, dokumentácia",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Aktualizovať schémy a označenie obvodov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Dokumentácia rozvodov a jednopólové schémy sú aktuálne",
+          "check": "Schémy a označenie obvodov zohľadňujú posledné zmeny.",
+          "deficiency": "Nový okruh nie je zakreslený."
         },
         {
           "id": "3.3.03",
-          "text": "Vonkajšie vplyvy sú určené a zodpovedajú užívaniu",
+          "text": "Zodpovedá určenie vonkajších vplyvov reálnemu prostrediu?",
           "evidence": "Protokol vonkajších vplyvov",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zabezpečiť odborné prehodnotenie pri zmenách.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Vonkajšie vplyvy sú určené a zodpovedajú užívaniu",
+          "check": "Odborné určenie zohľadňuje vlhkosť, prach a spôsob využitia priestorov.",
+          "deficiency": "Pôvodne suchá miestnosť sa používa ako mokrá prevádzka."
         },
         {
           "id": "3.3.04",
-          "text": "OPaOS elektrických zariadení sú v príslušných lehotách",
+          "text": "Sú odborné prehliadky a odborné skúšky elektrických zariadení vykonané v príslušných lehotách?",
           "evidence": "Revízne správy, rozsah, závery",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zabezpečiť chýbajúce OPaOS a nápravu zistení.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "OPaOS elektrických zariadení sú v príslušných lehotách",
+          "check": "Správy pokrývajú všetky relevantné zariadenia, platné lehoty a závady sú riešené.",
+          "deficiency": "Prekročená lehota alebo nezahrnutý rozvádzač."
         },
         {
           "id": "3.3.05",
-          "text": "Ochrana pred bleskom a uzemnenie sú evidované a kontrolované",
+          "text": "Sú bleskozvod, uzemnenie a ochrana pred bleskom evidované a odborne kontrolované?",
           "evidence": "Správy LPS, projekt",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zabezpečiť odbornú kontrolu podľa konkrétneho systému.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Ochrana pred bleskom a uzemnenie sú evidované a kontrolované",
+          "check": "Doklady identifikujú konkrétny systém a zahŕňajú požadované kontroly a nápravu závad.",
+          "deficiency": "Chýbajúca správa po úprave strechy."
         },
         {
           "id": "3.3.06",
-          "text": "Rozvádzače sú uzavreté a prístupné oprávneným osobám",
+          "text": "Sú rozvádzače uzavreté a chránené pred neoprávneným prístupom?",
           "evidence": "Obhliadka, zámky, značenie",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zamedziť neoprávnenému prístupu a obnoviť krytie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Rozvádzače sú uzavreté a prístupné oprávneným osobám",
+          "check": "Kryty a zámky sú nepoškodené a prístup je určený oprávneným osobám.",
+          "deficiency": "Otvorený rozvádzač v spoločnej chodbe."
         },
         {
           "id": "3.3.07",
-          "text": "Pred rozvádzačmi je voľný bezpečný prístup",
+          "text": "Je pred rozvádzačmi voľný bezpečný prístup?",
           "evidence": "Obhliadka",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Odstrániť prekážky a skladovaný materiál.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Pred rozvádzačmi je voľný bezpečný prístup",
+          "check": "Priestor umožňuje bezpečnú obsluhu a údržbu podľa dokumentácie.",
+          "deficiency": "Kartóny alebo nábytok blokujú rozvádzač."
         },
         {
           "id": "3.3.08",
-          "text": "Káble, zásuvky a prívody bez viditeľného poškodenia",
+          "text": "Sú káble, zásuvky a prívody bez viditeľného poškodenia?",
           "evidence": "Obhliadka bez otvárania krytov",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Vyradiť poškodené časti a zabezpečiť opravu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Káble, zásuvky a prívody bez viditeľného poškodenia",
+          "check": "Prístupné časti bez otvorenia krytov nevykazujú poškodenú izoláciu ani známky prehriatia.",
+          "deficiency": "Prasknutá zásuvka alebo obnažený vodič."
         },
         {
           "id": "3.3.09",
-          "text": "Predlžovacie prívody a dočasné rozvody sa používajú bezpečne",
+          "text": "Používajú sa predlžovacie káble a dočasné rozvody bezpečne?",
           "evidence": "Obhliadka, miestne pravidlá",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Odstrániť nevhodné dočasné zapojenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Predlžovacie prívody a dočasné rozvody sa používajú bezpečne",
+          "check": "Zapojenia zodpovedajú určeniu, zaťaženiu a podmienkam prostredia.",
+          "deficiency": "Reťazenie predlžovačiek alebo kábel pod dverami."
         },
         {
           "id": "3.3.10",
-          "text": "Elektrické spotrebiče a náradie majú určené kontroly",
+          "text": "Majú elektrické spotrebiče a náradie určený režim kontrol?",
           "evidence": "Evidencia, záznamy",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Určiť režim kontrol podľa rizika a požiadaviek.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Elektrické spotrebiče a náradie majú určené kontroly",
+          "check": "Evidencia pokrýva používané prostriedky a kontroly podľa rizika a požiadaviek.",
+          "deficiency": "Poškodené náradie zostáva v používaní."
         },
         {
           "id": "3.3.11",
-          "text": "Núdzové a hlavné vypínanie je označené",
+          "text": "Sú hlavné a núdzové vypínače označené a dostupné?",
           "evidence": "Projekt, označenie",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Doplniť označenie a overiť funkciu odborne.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Núdzové a hlavné vypínanie je označené",
+          "check": "Identifikácia súhlasí so schémou a určenou funkciou.",
+          "deficiency": "Neoznačený alebo zakrytý hlavný vypínač."
         },
         {
           "id": "3.3.12",
-          "text": "UPS, batérie a dieselgenerátor majú plán skúšok",
+          "text": "Majú UPS, záložné batérie a generátor doložený servis a plán skúšok?",
           "evidence": "Servis, protokoly, záťažové skúšky",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zabezpečiť odborné skúšky a plán údržby.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "UPS, batérie a dieselgenerátor majú plán skúšok",
+          "check": "Prevádzkové skúšky a údržba zodpovedajú projektu, kritickosti a výrobcom.",
+          "deficiency": "Nevykonaná skúška zálohy alebo hlásená porucha batérie."
         },
         {
           "id": "3.3.13",
-          "text": "Nabíjačky elektromobilov sú bezpečne prevádzkované",
+          "text": "Sú nabíjacie stanice elektromobilov bezpečne prevádzkované?",
           "evidence": "Projekt, revízie, obhliadka",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Preveriť ochrany, servis a požiarne rozhrania.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Nabíjačky elektromobilov sú bezpečne prevádzkované",
+          "check": "Doklady a odborné kontroly pokrývajú ochrany, servis a požiarne rozhrania.",
+          "deficiency": "Poškodený kábel alebo nezahrnutie stanice do revízie."
         },
         {
           "id": "3.3.14",
-          "text": "Termografická diagnostika kritických rozvádzačov je posúdená",
+          "text": "Bola posúdená vhodnosť termografie kritických rozvádzačov?",
           "evidence": "Záznam termografie alebo plán",
           "law": "124/2006; 508/2009; projekt; STN podľa zariadenia",
           "expert": "Revízny technik EZ",
           "measure": "Zvážiť odbornú diagnostiku podľa kritickosti; nejde o všeobecnú povinnosť.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Termografická diagnostika kritických rozvádzačov je posúdená",
+          "check": "Rozhodnutie o diagnostike vychádza z rizika a kritickosti; nejde o všeobecnú povinnosť.",
+          "deficiency": "Opakované prehrievanie bez odborného preverenia."
         }
       ]
     },
@@ -331,183 +433,243 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.4.01",
-          "text": "Dokumentácia PBS je dostupná a zodpovedá užívaniu",
+          "text": "Je dostupné aktuálne riešenie protipožiarnej bezpečnosti stavby (PBS)?",
           "evidence": "PBS, pôdorysy, zmeny",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Preveriť zmeny so špecialistom PO.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Dokumentácia PBS je dostupná a zodpovedá užívaniu",
+          "check": "PBS zodpovedá účelu užívania, dispozícii a realizovaným zmenám.",
+          "deficiency": "Zmena dispozície bez preverenia požiarneho riešenia."
         },
         {
           "id": "3.4.02",
-          "text": "Požiarne úseky a deliace konštrukcie sú zachované",
+          "text": "Sú zachované požiarne úseky a požiarne deliace konštrukcie?",
           "evidence": "PBS, obhliadka",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť porušenie požiarnej celistvosti.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Požiarne úseky a deliace konštrukcie sú zachované",
+          "check": "Steny, stropy a otvory zodpovedajú PBS a neobsahujú zjavné nepovolené narušenia.",
+          "deficiency": "Nový otvor medzi požiarnymi úsekmi."
         },
         {
           "id": "3.4.03",
-          "text": "Požiarne prestupy sú riadne utesnené a identifikovateľné",
+          "text": "Sú káblové a potrubné prestupy cez požiarne deliace konštrukcie správne utesnené?",
           "evidence": "Fotografie, doklady o systéme",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Doplniť certifikované utesnenie podľa PBS.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Požiarne prestupy sú riadne utesnené a identifikovateľné",
+          "check": "Použitý systém a doklady zodpovedajú požadovanej odolnosti a skutočnému prestupu.",
+          "deficiency": "Neutesnený otvor okolo káblov alebo obyčajná pena bez preukázania vhodnosti."
         },
         {
           "id": "3.4.04",
-          "text": "Požiarne dvere a uzávery sú funkčné a bez blokovania",
+          "text": "Sú požiarne dvere a uzávery funkčné a bez blokovania?",
           "evidence": "Kontroly, obhliadka",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť kliny a zabezpečiť servis.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Požiarne dvere a uzávery sú funkčné a bez blokovania",
+          "check": "Uzávery majú doložené kontroly a ich samozatváranie nie je znemožnené.",
+          "deficiency": "Klin pod požiarnymi dverami alebo poškodený zatvárač."
         },
         {
           "id": "3.4.05",
-          "text": "Únikové cesty a východy sú trvale voľné",
+          "text": "Sú únikové cesty a únikové východy trvalo voľné?",
           "evidence": "Obhliadka všetkých podlaží",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Bezodkladne uvoľniť únikové cesty.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Únikové cesty a východy sú trvale voľné",
+          "check": "Celá určená trasa je priechodná a bez uloženého materiálu alebo blokovania.",
+          "deficiency": "Skrinka pred únikovým východom."
         },
         {
           "id": "3.4.06",
-          "text": "Únikové dvere sa dajú bezpečne otvoriť pri úniku",
+          "text": "Dajú sa únikové dvere počas úniku bezpečne otvoriť?",
           "evidence": "Obhliadka, riadená skúška",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť blokovanie a preveriť systém otvárania.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Únikové dvere sa dajú bezpečne otvoriť pri úniku",
+          "check": "Otváranie zodpovedá PBS a použitému systému aj pri relevantných poruchových stavoch.",
+          "deficiency": "Zamknuté dvere vyžadujúce nedostupný kľúč."
         },
         {
           "id": "3.4.07",
-          "text": "Značenie úniku zodpovedá skutočnej dispozícii",
+          "text": "Vedie značenie úniku správnym smerom podľa aktuálnej dispozície?",
           "evidence": "Pôdorys, obhliadka",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Doplniť a opraviť značenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Značenie úniku zodpovedá skutočnej dispozícii",
+          "check": "Značky sú viditeľné, zrozumiteľné a vedú po schválenej únikovej trase.",
+          "deficiency": "Šípka smeruje k zrušenému východu."
         },
         {
           "id": "3.4.08",
-          "text": "Núdzové osvetlenie má doložené kontroly a skúšky",
+          "text": "Sú kontroly a skúšky núdzového osvetlenia doložené?",
           "evidence": "Protokoly, evidencia",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Zabezpečiť skúšky a opravu porúch.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Núdzové osvetlenie má doložené kontroly a skúšky",
+          "check": "Záznamy pokrývajú určený systém a hlásené poruchy sú riešené.",
+          "deficiency": "Nefunkčné svietidlo alebo chýbajúci záznam skúšky."
         },
         {
           "id": "3.4.09",
-          "text": "Hasiace prístroje sú prístupné, označené a kontrolované",
+          "text": "Sú hasiace prístroje dostupné, označené a s platnými kontrolami?",
           "evidence": "Register HP, štítky",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Doplniť chýbajúce HP a zabezpečiť kontroly.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Hasiace prístroje sú prístupné, označené a kontrolované",
+          "check": "Typy, počet a umiestnenie sú podľa PBS a príslušných požiadaviek; kontroly sú doložené.",
+          "deficiency": "Zakrytý prístroj alebo prekročená lehota kontroly."
         },
         {
           "id": "3.4.10",
-          "text": "Hadicové zariadenia a hydranty sú prístupné a kontrolované",
+          "text": "Sú hydranty a hadicové zariadenia dostupné a kontrolované?",
           "evidence": "Protokoly, obhliadka",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Zabezpečiť kontrolu a odstrániť prekážky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Hadicové zariadenia a hydranty sú prístupné a kontrolované",
+          "check": "Prístup je voľný, vybavenie je kompletné a požadované kontroly sú doložené.",
+          "deficiency": "Zablokovaná hydrantová skriňa alebo chýbajúca hadica."
         },
         {
           "id": "3.4.11",
-          "text": "EPS má doložené kontroly, poruchy a obslužný režim",
+          "text": "Má elektrická požiarna signalizácia (EPS) doložené kontroly a funkčný obslužný režim?",
           "evidence": "Prevádzková kniha, protokoly",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť poruchy a obnoviť režim kontrol.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "EPS má doložené kontroly, poruchy a obslužný režim",
+          "check": "Doklady, kniha prevádzky a stav ústredne nepreukazujú nevyriešenú poruchu bez náhradných opatrení.",
+          "deficiency": "Vypnutá slučka bez schváleného režimu."
         },
         {
           "id": "3.4.12",
-          "text": "Hlasová signalizácia požiaru má doložené skúšky, ak je zriadená",
+          "text": "Sú skúšky hlasovej signalizácie požiaru doložené, ak je zriadená?",
           "evidence": "Protokoly, scenár",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Zabezpečiť funkčné skúšky v požadovanom rozsahu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Hlasová signalizácia požiaru má doložené skúšky, ak je zriadená",
+          "check": "Doklady pokrývajú určené zóny, scenáre a odstránenie porúch.",
+          "deficiency": "Nepočuteľné hlásenie v kontrolovanej zóne."
         },
         {
           "id": "3.4.13",
-          "text": "SHZ a jeho zdroje vody sú prevádzkyschopné, ak sú zriadené",
+          "text": "Je stabilné hasiace zariadenie (SHZ) a jeho zdroj vody prevádzkyschopný?",
           "evidence": "Protokoly, prevádzkové záznamy",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť poruchy a zabezpečiť odbornú kontrolu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "SHZ a jeho zdroje vody sú prevádzkyschopné, ak sú zriadené",
+          "check": "Kontroly a prevádzkové záznamy preukazujú pripravenosť systému podľa projektu.",
+          "deficiency": "Uzavretý ventil bez riadeného odstavenia alebo porucha čerpadla."
         },
         {
           "id": "3.4.14",
-          "text": "Zariadenia na odvod tepla a splodín horenia sú kontrolované",
+          "text": "Sú zariadenia na odvod tepla a splodín horenia kontrolované?",
           "evidence": "Protokoly, projekt",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Zabezpečiť servis a funkčné skúšky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Zariadenia na odvod tepla a splodín horenia sú kontrolované",
+          "check": "Doklady preukazujú skúšky určených zariadení a riešenie porúch.",
+          "deficiency": "Nefunkčný pohon odvodného otvoru."
         },
         {
           "id": "3.4.15",
-          "text": "Požiarne klapky a nadväznosti VZT sú doložené",
+          "text": "Sú požiarne klapky identifikované a majú doložené skúšky?",
           "evidence": "Register klapiek, skúšky",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Doplniť evidenciu a zabezpečiť skúšky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Požiarne klapky a nadväznosti VZT sú doložené",
+          "check": "Register, označenie a protokoly zodpovedajú projektu vrátane nadväzností VZT.",
+          "deficiency": "Nedostupná klapka bez kontroly."
         },
         {
           "id": "3.4.16",
-          "text": "Väzby EPS, výťahov, VZT, dverí a prístupového systému sú overené",
+          "text": "Boli odborne overené vzájomné požiarne väzby EPS, výťahov, VZT a dverí?",
           "evidence": "Matica príčin a následkov, protokoly",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Naplánovať koordinovanú odbornú skúšku.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Väzby EPS, výťahov, VZT, dverí a prístupového systému sú overené",
+          "check": "Koordinované skúšky zodpovedajú projektovému scenáru a výsledky sú zdokumentované.",
+          "deficiency": "Pri skúške sa neuvoľní určený uzáver alebo nezastaví VZT."
         },
         {
           "id": "3.4.17",
-          "text": "Prístupové komunikácie a nástupné plochy HaZZ sú voľné",
+          "text": "Sú prístupové komunikácie a nástupné plochy pre hasičov voľné?",
           "evidence": "PBS, vonkajšia obhliadka",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Odstrániť prekážky a obnoviť značenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Prístupové komunikácie a nástupné plochy HaZZ sú voľné",
+          "check": "Trasy a plochy zodpovedajú PBS a nie sú blokované vozidlami či prekážkami.",
+          "deficiency": "Parkovanie na vyhradenej nástupnej ploche."
         },
         {
           "id": "3.4.18",
-          "text": "Požiarna dokumentácia a školenia zodpovedajú povinnostiam",
+          "text": "Je dokumentácia PO aktuálna a školenia preukázateľné?",
           "evidence": "Dokumentácia PO, záznamy",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Aktualizovať dokumentáciu a školenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Požiarna dokumentácia a školenia zodpovedajú povinnostiam",
+          "check": "Dokumenty a záznamy zodpovedajú činnostiam, osobám a povinnostiam.",
+          "deficiency": "Neaktuálne poplachové smernice alebo chýbajúci záznam školenia."
         },
         {
           "id": "3.4.19",
-          "text": "Preventívne protipožiarne prehliadky a nápravy sú evidované",
+          "text": "Vykonávajú sa preventívne protipožiarne prehliadky a overuje sa náprava?",
           "evidence": "Požiarna kniha",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Zabezpečiť prehliadky a uzatvoriť nálezy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Preventívne protipožiarne prehliadky a nápravy sú evidované",
+          "check": "Prehliadky majú správny rozsah, termíny a zdokumentované uzatvorenie nálezov.",
+          "deficiency": "Opakovaný nález bez nápravného opatrenia."
         },
         {
           "id": "3.4.20",
-          "text": "Evakuácia osôb so zníženou schopnosťou pohybu je riešená",
+          "text": "Je riešená evakuácia osôb so zníženou schopnosťou pohybu?",
           "evidence": "PBS, evakuačný postup",
           "law": "314/2001; 121/2002; 94/2004; projekt PBS",
           "expert": "Technik PO / špecialista PO",
           "measure": "Doplniť postup podľa projektového riešenia a osôb.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "originalText": "Evakuácia osôb so zníženou schopnosťou pohybu je riešená",
+          "check": "Postup zodpovedá PBS, prítomným osobám a dostupným prostriedkom.",
+          "deficiency": "Nie je určená pomoc pre osobu, ktorá nemôže použiť schodisko."
         }
       ]
     },
@@ -516,129 +678,171 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.5.01",
-          "text": "Register VTZ obsahuje identifikáciu, zaradenie a parametre",
+          "text": "Obsahuje register VTZ identifikáciu, zaradenie a parametre každého zariadenia?",
           "evidence": "Pasport, výrobné štítky",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Doplniť zariadenia a odborné zaradenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Register VTZ obsahuje identifikáciu, zaradenie a parametre",
+          "check": "Evidencia zodpovedá skutočnosti a odborné zaradenie je doložené.",
+          "deficiency": "Nádoba bez identifikácie alebo určeného zaradenia."
         },
         {
           "id": "3.5.02",
-          "text": "Sprievodná technická dokumentácia je dostupná",
+          "text": "Sú dostupné návody a sprievodná technická dokumentácia VTZ?",
           "evidence": "Návody, pasporty",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Vyžiadať chýbajúcu dokumentáciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Sprievodná technická dokumentácia je dostupná",
+          "check": "Dokumentácia je priraditeľná ku konkrétnemu zariadeniu a dostupná obsluhe.",
+          "deficiency": "Chýba návod na bezpečné používanie."
         },
         {
           "id": "3.5.03",
-          "text": "Úradné a opakované úradné skúšky sú doložené, ak sa vyžadujú",
+          "text": "Sú doložené úradné a opakované úradné skúšky tam, kde sú potrebné?",
           "evidence": "Osvedčenia OPO",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zabezpečiť príslušné skúšky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Úradné a opakované úradné skúšky sú doložené, ak sa vyžadujú",
+          "check": "Doklady príslušnej oprávnenej osoby pokrývajú zariadenie a požadovaný rozsah.",
+          "deficiency": "Zariadenie bez povinnej úradnej skúšky."
         },
         {
           "id": "3.5.04",
-          "text": "OPaOS VTZ sú v určenom rozsahu a lehotách",
+          "text": "Sú odborné prehliadky a skúšky VTZ vykonané v správnom rozsahu a lehotách?",
           "evidence": "Správy RT, register",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zabezpečiť chýbajúce skúšky a nápravu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "OPaOS VTZ sú v určenom rozsahu a lehotách",
+          "check": "Správy zodpovedajú identifikácii, zaradeniu a lehotám; závady sú riešené.",
+          "deficiency": "Prekročená lehota alebo neúplný rozsah správy."
         },
         {
           "id": "3.5.05",
-          "text": "Odborná spôsobilosť obsluhy a údržby zodpovedá zariadeniam",
+          "text": "Majú obsluha a údržba VTZ potrebnú odbornú spôsobilosť?",
           "evidence": "Preukazy, osvedčenia, poverenia",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Preveriť kvalifikáciu a doplniť školenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Odborná spôsobilosť obsluhy a údržby zodpovedá zariadeniam",
+          "check": "Doklady a poverenia zodpovedajú konkrétnym činnostiam a zariadeniam.",
+          "deficiency": "Osoba obsluhuje zariadenie bez potrebného dokladu."
         },
         {
           "id": "3.5.06",
-          "text": "Tlakové nádoby a expanzné nádoby sú identifikované",
+          "text": "Sú tlakové a expanzné nádoby identifikované a odborne zaradené?",
           "evidence": "Štítky, revízne správy",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Preveriť zaradenie a požadované kontroly.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Tlakové nádoby a expanzné nádoby sú identifikované",
+          "check": "Štítky a dokumenty umožňujú určiť parametre a režim kontrol.",
+          "deficiency": "Nádoba s nečitateľným štítkom bez pasportu."
         },
         {
           "id": "3.5.07",
-          "text": "Poistné ventily a tlakomery majú doložené kontroly",
+          "text": "Sú kontroly poistných ventilov a tlakomerov doložené?",
           "evidence": "Servisné protokoly",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zabezpečiť kontrolu ochranných prvkov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Poistné ventily a tlakomery majú doložené kontroly",
+          "check": "Doklady pokrývajú ochranné prvky v požadovanom režime.",
+          "deficiency": "Neidentifikovaný poistný ventil alebo chýbajúca skúška."
         },
         {
           "id": "3.5.08",
-          "text": "Plynové rozvody a spotrebiče majú doklady a označenie",
+          "text": "Majú plynové rozvody a spotrebiče aktuálne doklady a označenie?",
           "evidence": "Schémy, OPaOS, obhliadka",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Doplniť dokumentáciu a odborné kontroly.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Plynové rozvody a spotrebiče majú doklady a označenie",
+          "check": "Schémy, kontroly a viditeľná identifikácia zodpovedajú skutočnému stavu.",
+          "deficiency": "Neoznačený rozvod alebo nedoložená zmena."
         },
         {
           "id": "3.5.09",
-          "text": "Uzávery plynu sú označené a dostupné",
+          "text": "Sú plynové uzávery označené a dostupné?",
           "evidence": "Obhliadka, havarijné pokyny",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Uvoľniť prístup a obnoviť označenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Uzávery plynu sú označené a dostupné",
+          "check": "Obsluha ich vie rýchlo identifikovať a prístup nie je blokovaný.",
+          "deficiency": "Uzáver za uloženým materiálom."
         },
         {
           "id": "3.5.10",
-          "text": "Detekcia plynu a jej väzby sú kontrolované, ak sú zriadené",
+          "text": "Sú detektory plynu a ich nadväznosti kontrolované, ak sú zriadené?",
           "evidence": "Kalibračné a funkčné protokoly",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zabezpečiť odborné overenie detekcie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Detekcia plynu a jej väzby sú kontrolované, ak sú zriadené",
+          "check": "Doklady potvrdzujú funkčné overenie a požadovanú kalibráciu.",
+          "deficiency": "Porucha snímača alebo chýbajúci protokol."
         },
         {
           "id": "3.5.11",
-          "text": "Výťahy majú úplnú evidenciu prehliadok a skúšok",
+          "text": "Majú všetky výťahy kompletné doklady o prehliadkach a skúškach?",
           "evidence": "Knihy výťahov, správy",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Doplniť skúšky podľa zaradenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Výťahy majú úplnú evidenciu prehliadok a skúšok",
+          "check": "Kniha a správy každého výťahu pokrývajú príslušné povinnosti a nápravy.",
+          "deficiency": "Chýbajúca skúška jedného výťahu."
         },
         {
           "id": "3.5.12",
-          "text": "Výťahové núdzové spojenie a vyslobodzovanie sú zabezpečené",
+          "text": "Je zabezpečené núdzové spojenie a odborné vyslobodenie osôb z výťahu?",
           "evidence": "Zmluva, protokoly, pokyny",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Overiť spojenie a postup vyslobodenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Výťahové núdzové spojenie a vyslobodzovanie sú zabezpečené",
+          "check": "Spojenie a dostupnosť záchrany sú preukázané a postupy jasné.",
+          "deficiency": "Nefunkčný alarm alebo neurčený kontakt."
         },
         {
           "id": "3.5.13",
-          "text": "Strojovne a šachty výťahov sú chránené pred neoprávneným vstupom",
+          "text": "Sú výťahové strojovne a šachty chránené pred neoprávneným vstupom?",
           "evidence": "Obhliadka prístupných častí",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zabezpečiť vstupy; odbornú kontrolu vykoná servis.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Strojovne a šachty výťahov sú chránené pred neoprávneným vstupom",
+          "check": "Prístupné vstupy sú uzavreté a určené len oprávneným osobám.",
+          "deficiency": "Odomknutá strojovňa."
         },
         {
           "id": "3.5.14",
-          "text": "Servisné plošiny a zdvíhacie mechanizmy majú režim kontrol",
+          "text": "Majú servisné plošiny a zdvíhacie mechanizmy určené a doložené kontroly?",
           "evidence": "Register, návody, doklady",
           "law": "124/2006; 508/2009; dokumentácia výrobcu",
           "expert": "RT príslušnej skupiny / OPO",
           "measure": "Zaradiť zariadenia a zabezpečiť kontroly.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Servisné plošiny a zdvíhacie mechanizmy majú režim kontrol",
+          "check": "Register a návody pokrývajú všetky používané zariadenia.",
+          "deficiency": "Plošina bez dokladov o kontrole."
         }
       ]
     },
@@ -647,111 +851,147 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.6.01",
-          "text": "Existuje pasport zdrojov tepla, chladu a VZT s výkonmi",
+          "text": "Je k dispozícii register vykurovacích, chladiacich a VZT zariadení s výkonmi?",
           "evidence": "Projekt, štítky, register",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Doplniť údaje o výkone a zariadeniach.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Existuje pasport zdrojov tepla, chladu a VZT s výkonmi",
+          "check": "Zoznam obsahuje zdroje, jednotky a údaje potrebné na určenie povinností.",
+          "deficiency": "Chýbajúce výkonové údaje chladiča."
         },
         {
           "id": "3.6.02",
-          "text": "Je posúdená povinnosť pravidelnej kontroly systémov",
+          "text": "Bola posúdená povinnosť pravidelných kontrol vykurovania a klimatizácie?",
           "evidence": "Výkony, správy, výnimky",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Určiť uplatniteľnosť zákona a zabezpečiť kontrolu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Je posúdená povinnosť pravidelnej kontroly systémov",
+          "check": "Rozhodnutie je doložené podľa výkonu, systému a prípadnej výnimky.",
+          "deficiency": "Kontrola nebola vykonaná a výnimka nie je doložená."
         },
         {
           "id": "3.6.03",
-          "text": "Kotolňa a strojovne sú v bezpečnom prevádzkovom stave",
+          "text": "Sú kotolňa a strojovne vizuálne bezpečné a riadne udržiavané?",
           "evidence": "Obhliadka, servis",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Odstrániť závady a obmedziť neoprávnený vstup.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Kotolňa a strojovne sú v bezpečnom prevádzkovom stave",
+          "check": "Prístup je riadený a zjavné poruchy, úniky či prekážky sú riešené.",
+          "deficiency": "Únik média, blokovaný prístup alebo nepovolený sklad."
         },
         {
           "id": "3.6.04",
-          "text": "Servis kotlov, čerpadiel a výmenníkov je doložený",
+          "text": "Je doložený servis kotlov, čerpadiel a výmenníkov?",
           "evidence": "Servisné protokoly",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Zaviesť plán preventívnej údržby.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Servis kotlov, čerpadiel a výmenníkov je doložený",
+          "check": "Záznamy zodpovedajú plánu a pokrývajú konkrétne zariadenia.",
+          "deficiency": "Dlhodobo nevykonaný servis kritického čerpadla."
         },
         {
           "id": "3.6.05",
-          "text": "Chladiace zariadenia majú evidenciu chladiva a únikov",
+          "text": "Sú chladiace zariadenia evidované vrátane chladiva a relevantných kontrol úniku?",
           "evidence": "Register, servisné záznamy",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Preveriť F-plynové povinnosti podľa typu a množstva chladiva.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Chladiace zariadenia majú evidenciu chladiva a únikov",
+          "check": "Typ a náplň umožňujú určiť povinnosti, servis a úniky sú doložené.",
+          "deficiency": "Neznáma náplň alebo chýbajúca povinná kontrola."
         },
         {
           "id": "3.6.06",
-          "text": "VZT filtre sú menené podľa prevádzkových podmienok",
+          "text": "Vymieňajú sa filtre VZT podľa stavu a prevádzkových podmienok?",
           "evidence": "Plán výmen, záznamy",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Vymeniť zanesené filtre a nastaviť plán údržby.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "VZT filtre sú menené podľa prevádzkových podmienok",
+          "check": "Interval a vykonané výmeny sú doložené; filtre nie sú zjavne zanesené.",
+          "deficiency": "Zanesený filter bez záznamu výmeny."
         },
         {
           "id": "3.6.07",
-          "text": "VZT potrubia a jednotky sú hygienicky udržiavané",
+          "text": "Sú VZT jednotky a potrubia hygienicky udržiavané?",
           "evidence": "Obhliadka, servis",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Zabezpečiť čistenie a odstránenie zdroja kontaminácie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "VZT potrubia a jednotky sú hygienicky udržiavané",
+          "check": "Servis a stav prístupných častí preukazujú primeranú čistotu.",
+          "deficiency": "Viditeľná pleseň alebo usadeniny bez riešenia."
         },
         {
           "id": "3.6.08",
-          "text": "Nasávanie a výfuky VZT nie sú blokované ani kontaminované",
+          "text": "Sú vonkajšie nasávania a výfuky VZT voľné a vhodne umiestnené?",
           "evidence": "Obhliadka strechy, fasády",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Odstrániť prekážky a preveriť umiestnenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Nasávanie a výfuky VZT nie sú blokované ani kontaminované",
+          "check": "Nie sú blokované a riziko nasávania znečistenia je posúdené.",
+          "deficiency": "Nasávanie pri zdroji výfukových plynov."
         },
         {
           "id": "3.6.09",
-          "text": "Kondenzát je spoľahlivo odvádzaný",
+          "text": "Je kondenzát z klimatizácie a VZT bezpečne odvádzaný?",
           "evidence": "Obhliadka, servis",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Vyčistiť odtoky a odstrániť úniky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Kondenzát je spoľahlivo odvádzaný",
+          "check": "Odtoky sú funkčné a voda neuniká do priestorov či technológie.",
+          "deficiency": "Upchatý odtok a voda na podlahe."
         },
         {
           "id": "3.6.10",
-          "text": "Teploty a regulácia zodpovedajú prevádzke",
+          "text": "Zodpovedá regulácia teploty skutočnému využitiu priestorov?",
           "evidence": "BMS trendy, sťažnosti",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Nastaviť reguláciu a preveriť nerovnomernosť.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Teploty a regulácia zodpovedajú prevádzke",
+          "check": "Nastavenia a prevádzkové údaje zohľadňujú obsadenosť a hlásené problémy.",
+          "deficiency": "Trvalé prehrievanie kancelárií bez reakcie."
         },
         {
           "id": "3.6.11",
-          "text": "Vetranie garáží a detekcia CO sú kontrolované, ak existujú",
+          "text": "Je doložená kontrola vetrania garáže a detekcie CO, ak sú zriadené?",
           "evidence": "Protokoly, projekt",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Zabezpečiť funkčné overenie a servis.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Vetranie garáží a detekcia CO sú kontrolované, ak existujú",
+          "check": "Protokoly pokrývajú snímače, ventilátory a projektové väzby.",
+          "deficiency": "Porucha snímača CO bez nápravy."
         },
         {
           "id": "3.6.12",
-          "text": "Mrazová ochrana a poruchové hlásenia sú funkčné",
+          "text": "Sú ochrany proti zamrznutiu a poruchové hlásenia odborne overené?",
           "evidence": "BMS alarmy, servis",
           "law": "314/2012; 321/2014; 355/2007; 508/2009 podľa zaradenia",
           "expert": "Špecialista TZB / servis",
           "measure": "Overiť ochranné funkcie odborným servisom.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Mrazová ochrana a poruchové hlásenia sú funkčné",
+          "check": "Servis a záznamy preukazujú funkciu príslušných ochrán.",
+          "deficiency": "Vyradený mrazový termostat."
         }
       ]
     },
@@ -760,102 +1000,135 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.7.01",
-          "text": "Posúdenie rizík pokrýva prevádzku a údržbu budovy",
+          "text": "Zahŕňa posúdenie rizík prevádzku aj údržbu budovy?",
           "evidence": "Analýza rizík",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Aktualizovať riziká pre jednotlivé činnosti.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Posúdenie rizík pokrýva prevádzku a údržbu budovy",
+          "check": "Dokument pokrýva konkrétne práce, miesta, osoby a preventívne opatrenia.",
+          "deficiency": "Riziká práce na streche alebo v strojovni chýbajú."
         },
         {
           "id": "3.7.02",
-          "text": "Pravidlá spoločných pracovísk sú dohodnuté",
+          "text": "Sú dohodnuté pravidlá BOZP na spoločných pracoviskách viacerých subjektov?",
           "evidence": "Písomná dohoda, pokyny",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Dohodnúť koordináciu bezpečnosti medzi subjektmi.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Pravidlá spoločných pracovísk sú dohodnuté",
+          "check": "Písomná koordinácia pokrýva vzájomné riziká, informovanie a zodpovednosť.",
+          "deficiency": "Dodávateľ pracuje bez informácie o rizikách objektu."
         },
         {
           "id": "3.7.03",
-          "text": "Chodby a schodiská sú bez prekážok a rizika pošmyknutia",
+          "text": "Sú chodby a schodiská bez prekážok a nebezpečenstva pošmyknutia?",
           "evidence": "Obhliadka",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Odstrániť prekážky a zabezpečiť protišmykové opatrenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Chodby a schodiská sú bez prekážok a rizika pošmyknutia",
+          "check": "Trasy sú voľné, povrchy bezpečné a znečistenie sa rieši.",
+          "deficiency": "Mokrý povrch bez opatrenia alebo káble v trase."
         },
         {
           "id": "3.7.04",
-          "text": "Schody, zábradlia a presklené plochy sú bezpečné",
+          "text": "Sú schody, zábradlia a presklené plochy bezpečné?",
           "evidence": "Obhliadka",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Opraviť poškodené prvky a doplniť označenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Schody, zábradlia a presklené plochy sú bezpečné",
+          "check": "Ochranné prvky a označenie sú funkčné a zodpovedajú podmienkam pracoviska.",
+          "deficiency": "Uvoľnené zábradlie alebo neoznačená riziková presklená plocha."
         },
         {
           "id": "3.7.05",
-          "text": "Technické miestnosti majú kontrolovaný vstup",
+          "text": "Je vstup do technických miestností kontrolovaný?",
           "evidence": "Obhliadka, režim kľúčov",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Zaviesť riadenie prístupu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Technické miestnosti majú kontrolovaný vstup",
+          "check": "Vstup je obmedzený podľa rizika a určené osoby majú prístup.",
+          "deficiency": "Otvorená strojovňa pre verejnosť."
         },
         {
           "id": "3.7.06",
-          "text": "Údržba na streche a vo výške má bezpečné postupy",
+          "text": "Sú práce na streche a vo výške vykonávané podľa bezpečného postupu?",
           "evidence": "Postupy, školenia, kotviace body",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Doplniť ochranu pred pádom a plán záchrany.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Údržba na streche a vo výške má bezpečné postupy",
+          "check": "Posúdené riziká, ochrana proti pádu, spôsobilosť a záchrana sú zabezpečené.",
+          "deficiency": "Práca pri voľnom okraji bez ochrany."
         },
         {
           "id": "3.7.07",
-          "text": "Práce s nebezpečnou energiou majú režim odpojenia",
+          "text": "Je pri údržbe zaistené bezpečné odpojenie nebezpečných energií?",
           "evidence": "Postupy LOTO, záznamy",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Zaviesť bezpečný postup izolácie energií.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Práce s nebezpečnou energiou majú režim odpojenia",
+          "check": "Postup zabraňuje neželanému spusteniu a rieši všetky relevantné energie.",
+          "deficiency": "Oprava zariadenia bez zabezpečenia proti spusteniu."
         },
         {
           "id": "3.7.08",
-          "text": "Čistiace chemikálie sú označené a bezpečne uložené",
+          "text": "Sú čistiace chemikálie označené a bezpečne skladované?",
           "evidence": "KBÚ, obhliadka",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Doplniť označenie, skladovanie a pokyny.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Čistiace chemikálie sú označené a bezpečne uložené",
+          "check": "Obaly, karty bezpečnostných údajov a podmienky skladovania sú primerané.",
+          "deficiency": "Chemikália v neoznačenej fľaši od nápoja."
         },
         {
           "id": "3.7.09",
-          "text": "OOPP údržby zodpovedajú vyhodnoteným rizikám",
+          "text": "Sú OOPP údržby vybrané podľa rizík a preukázateľne poskytnuté?",
           "evidence": "Zoznam, výdaj, školenia",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Aktualizovať výber a evidenciu OOPP.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "OOPP údržby zodpovedajú vyhodnoteným rizikám",
+          "check": "Výber, výdaj, stav a oboznámenie zodpovedajú vykonávaným prácam.",
+          "deficiency": "Chýbajúca vhodná ochrana očí pri práci s chemikáliou."
         },
         {
           "id": "3.7.10",
-          "text": "Prvá pomoc je zabezpečená podľa rizík a organizácie",
+          "text": "Je prvá pomoc zabezpečená podľa rizík a obsadenosti budovy?",
           "evidence": "Lekárničky, poverené osoby",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Doplniť prostriedky a organizáciu pomoci.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Prvá pomoc je zabezpečená podľa rizík a organizácie",
+          "check": "Prostriedky, určené osoby a kontakty sú dostupné a aktuálne.",
+          "deficiency": "Nedostupná lekárnička alebo neurčená osoba."
         },
         {
           "id": "3.7.11",
-          "text": "Pracovné úrazy a incidenty sa evidujú a analyzujú",
+          "text": "Evidujú sa pracovné úrazy a incidenty a vyhodnocujú sa ich príčiny?",
           "evidence": "Register, záznamy",
           "law": "124/2006; NV 391/2006; NV 387/2006",
           "expert": "Bezpečnostný technik",
           "measure": "Zaviesť nápravné a preventívne opatrenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/387/",
+          "originalText": "Pracovné úrazy a incidenty sa evidujú a analyzujú",
+          "check": "Udalosti sú zaznamenané podľa povinností a opatrenia sa sledujú.",
+          "deficiency": "Opakované pošmyknutia bez analýzy príčiny."
         }
       ]
     },
@@ -864,84 +1137,111 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.8.01",
-          "text": "Sú identifikované faktory pracovného prostredia a zodpovedné subjekty",
+          "text": "Sú identifikované faktory pracovného prostredia a subjekty zodpovedné za ich posúdenie?",
           "evidence": "Posudky, dohody",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Preveriť povinnosti zamestnávateľov a správcu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Sú identifikované faktory pracovného prostredia a zodpovedné subjekty",
+          "check": "Posúdenia a dohody pokrývajú konkrétne pracoviská a relevantné faktory.",
+          "deficiency": "Nie je jasné, kto rieši hluk z centrálnej VZT."
         },
         {
           "id": "3.8.02",
-          "text": "Osvetlenie pracovísk a komunikácií je vyhovujúce",
+          "text": "Je osvetlenie pracovísk a komunikácií primerané vykonávanej činnosti?",
           "evidence": "Merania, obhliadka",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Zabezpečiť odborné meranie podľa potreby a nápravu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Osvetlenie pracovísk a komunikácií je vyhovujúce",
+          "check": "Stav a potrebné odborné merania preukazujú splnenie požiadaviek.",
+          "deficiency": "Tmavá pracovná plocha alebo výrazné oslnenie."
         },
         {
           "id": "3.8.03",
-          "text": "Teplotno-vlhkostná mikroklíma je posúdená",
+          "text": "Je posúdená teplota, vlhkosť a tepelná záťaž pracovísk?",
           "evidence": "Merania, sťažnosti",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Zabezpečiť posúdenie a úpravu regulácie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Teplotno-vlhkostná mikroklíma je posúdená",
+          "check": "Dostupné posúdenia zohľadňujú druh práce a podmienky.",
+          "deficiency": "Opakované sťažnosti na teplo bez preverenia."
         },
         {
           "id": "3.8.04",
-          "text": "Vetranie a kvalita vnútorného vzduchu sú primerane posúdené",
+          "text": "Je posúdené vetranie a kvalita vnútorného vzduchu podľa obsadenosti?",
           "evidence": "Merania, servis, obsadenosť",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Preveriť kapacitu vetrania a zdroje znečistenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Vetranie a kvalita vnútorného vzduchu sú primerane posúdené",
+          "check": "Kapacita, servis a potrebné posúdenia zodpovedajú využívaniu priestorov.",
+          "deficiency": "Preplnená zasadačka s nedostatočným vetraním."
         },
         {
           "id": "3.8.05",
-          "text": "Hluk technológií nepredstavuje nevyhodnotené riziko",
+          "text": "Je hluk z technológií a pracoviska vyhodnotený podľa rizika?",
           "evidence": "Posudok, merania",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Zabezpečiť odborné posúdenie pri podozrení.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Hluk technológií nepredstavuje nevyhodnotené riziko",
+          "check": "Prípadné odborné merania a opatrenia pokrývajú relevantnú expozíciu.",
+          "deficiency": "Hlučná strojovňa bez posúdenia expozície údržby."
         },
         {
           "id": "3.8.06",
-          "text": "Sociálne zariadenia sú funkčné a kapacitne primerané",
+          "text": "Sú toalety a sociálne zariadenia funkčné a primerané obsadenosti?",
           "evidence": "Obhliadka, obsadenosť",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Odstrániť hygienické a kapacitné nedostatky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Sociálne zariadenia sú funkčné a kapacitne primerané",
+          "check": "Počet, dostupnosť, voda a hygienický stav zodpovedajú požiadavkám.",
+          "deficiency": "Nefunkčná toaleta alebo chýbajúca voda."
         },
         {
           "id": "3.8.07",
-          "text": "Upratovanie má stanovený rozsah a kontrolu kvality",
+          "text": "Je určený a kontrolovaný rozsah upratovania?",
           "evidence": "Harmonogram, záznamy",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Doplniť plán upratovania a kontrol.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Upratovanie má stanovený rozsah a kontrolu kvality",
+          "check": "Harmonogram zohľadňuje využitie priestorov a nálezy sa riešia.",
+          "deficiency": "Dlhodobo znečistené hygienické zariadenie."
         },
         {
           "id": "3.8.08",
-          "text": "Vlhkosť a plesne sú riešené pri zdroji",
+          "text": "Odstraňuje sa zdroj vlhkosti a plesní, nielen ich viditeľný prejav?",
           "evidence": "Obhliadka, sťažnosti",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Sanovať zdroj vlhkosti a kontamináciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Vlhkosť a plesne sú riešené pri zdroji",
+          "check": "Príčina je zistená a náprava preukázateľne účinná.",
+          "deficiency": "Opakovaná pleseň po povrchovom premaľovaní."
         },
         {
           "id": "3.8.09",
-          "text": "Pracoviská so zobrazovacími jednotkami majú posúdené podmienky",
+          "text": "Sú posúdené pracoviská s počítačmi a zobrazovacími jednotkami?",
           "evidence": "Ergonomické posúdenie, obhliadka",
           "law": "355/2007; NV 391/2006; predpisy faktorov práce",
           "expert": "PZS / odborník merania",
           "measure": "Upraviť pracovné podmienky a informovať zamestnávateľov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Pracoviská so zobrazovacími jednotkami majú posúdené podmienky",
+          "check": "Ergonómia, osvetlenie a organizácia práce zodpovedajú požiadavkám.",
+          "deficiency": "Nevhodná poloha monitora alebo neodstránené odrazy."
         }
       ]
     },
@@ -950,75 +1250,99 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.9.01",
-          "text": "Energetický certifikát je dostupný, ak je požadovaný",
+          "text": "Je k dispozícii energetický certifikát, ak sa vyžaduje?",
           "evidence": "Certifikát, doklady",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Zabezpečiť certifikáciu pri splnení podmienok.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Energetický certifikát je dostupný, ak je požadovaný",
+          "check": "Certifikát zodpovedá objektu a relevantnej povinnosti.",
+          "deficiency": "Chýbajúci požadovaný certifikát."
         },
         {
           "id": "3.9.02",
-          "text": "Povinnosti energetického auditu boli posúdené podľa subjektu",
+          "text": "Bola posúdená povinnosť energetického auditu príslušného subjektu?",
           "evidence": "Posúdenie, audit",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Overiť uplatniteľnosť a zabezpečiť audit.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Povinnosti energetického auditu boli posúdené podľa subjektu",
+          "check": "Uplatniteľnosť a prípadné plnenie sú zdokumentované.",
+          "deficiency": "Povinnosť sa nepreverila pri zmene veľkosti subjektu."
         },
         {
           "id": "3.9.03",
-          "text": "Povinnosť automatizácie a riadenia budovy je posúdená",
+          "text": "Boli posúdené požiadavky na automatizáciu a riadenie budovy?",
           "evidence": "Výkony TZB, BMS dokumentácia",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Preveriť zákonné podmienky a technickú realizovateľnosť.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Povinnosť automatizácie a riadenia budovy je posúdená",
+          "check": "Výkony a parametre systémov umožňujú doložiť uplatniteľnosť a plnenie.",
+          "deficiency": "Neznáme výkony systémov alebo nepodložená výnimka."
         },
         {
           "id": "3.9.04",
-          "text": "Spotreba energií je sledovaná po mesiacoch a druhoch médií",
+          "text": "Sleduje správca spotrebu energií podľa mesiacov a médií?",
           "evidence": "Faktúry, meradlá",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Zaviesť základnú energetickú bilanciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Spotreba energií je sledovaná po mesiacoch a druhoch médií",
+          "check": "Údaje sú dostupné a umožňujú identifikovať odchýlky.",
+          "deficiency": "K dispozícii je iba ročný súhrn bez možnosti analýzy."
         },
         {
           "id": "3.9.05",
-          "text": "Rozdelenie spotreby medzi nájomcov je zdokumentované",
+          "text": "Je rozúčtovanie spotreby medzi nájomcov transparentne zdokumentované?",
           "evidence": "Meradlá, pravidlá rozúčtovania",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Preveriť meranie a rozúčtovanie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Rozdelenie spotreby medzi nájomcov je zdokumentované",
+          "check": "Meranie a pravidlá rozdelenia zodpovedajú dohodám.",
+          "deficiency": "Neidentifikované meradlo alebo nejasný kľúč rozúčtovania."
         },
         {
           "id": "3.9.06",
-          "text": "BMS alarmy majú zodpovedné osoby a reakčný postup",
+          "text": "Majú alarmy BMS určené reakcie a zodpovedné osoby?",
           "evidence": "Záznam alarmov, SLA",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Nastaviť eskaláciu a evidenciu reakcií.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "BMS alarmy majú zodpovedné osoby a reakčný postup",
+          "check": "Alarmy majú postup eskalácie a zaznamenanú reakciu.",
+          "deficiency": "Kritický alarm bez reakcie alebo vlastníka."
         },
         {
           "id": "3.9.07",
-          "text": "Časové programy technológií zodpovedajú obsadenosti",
+          "text": "Zodpovedajú časové programy technológií skutočnej obsadenosti budovy?",
           "evidence": "BMS trendy, rozvrhy",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Optimalizovať prevádzkové časy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Časové programy technológií zodpovedajú obsadenosti",
+          "check": "Prevádzkové časy a nastavenia sú vyhodnocované s ohľadom na bezpečnosť a komfort.",
+          "deficiency": "VZT zbytočne beží mimo prevádzky bez dôvodu."
         },
         {
           "id": "3.9.08",
-          "text": "Sú identifikované energetické straty a investičné príležitosti",
+          "text": "Sú posúdené energetické straty a možnosti úspor?",
           "evidence": "Trendy, obhliadka, výpočty",
           "law": "555/2005; 321/2014; 314/2012",
           "expert": "Energetický špecialista / Facility",
           "measure": "Zadať odborné vyhodnotenie úspor a návratnosti.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2005/555/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2014/321/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2012/314/",
+          "originalText": "Sú identifikované energetické straty a investičné príležitosti",
+          "check": "Odborné hodnotenie rozlišuje úspory, náklady a prevádzkové riziká.",
+          "deficiency": "Opakované vysoké spotreby bez analýzy."
         }
       ]
     },
@@ -1027,93 +1351,123 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.10.01",
-          "text": "Dokumentácia vody a kanalizácie je aktuálna",
+          "text": "Sú schémy vodovodu a kanalizácie aktuálne?",
           "evidence": "Výkresy, schémy",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Aktualizovať schémy rozvodov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Dokumentácia vody a kanalizácie je aktuálna",
+          "check": "Doklady zodpovedajú rozvodom, uzáverom a realizovaným zmenám.",
+          "deficiency": "Nová vetva rozvodu nie je zakreslená."
         },
         {
           "id": "3.10.02",
-          "text": "Hlavné uzávery vody sú označené a dostupné",
+          "text": "Sú hlavné uzávery vody označené a dostupné?",
           "evidence": "Obhliadka, plán",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Označiť uzávery a zabezpečiť prístup.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Hlavné uzávery vody sú označené a dostupné",
+          "check": "Uzávery sa dajú identifikovať v pláne aj na mieste a sú prístupné.",
+          "deficiency": "Uzáver je zakrytý nábytkom."
         },
         {
           "id": "3.10.03",
-          "text": "Ochrana pitnej vody pred spätným tokom je riešená",
+          "text": "Je pitná voda chránená pred spätným tokom tam, kde je to potrebné?",
           "evidence": "Projekt, servis",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Preveriť ochranné prvky odborníkom.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Ochrana pitnej vody pred spätným tokom je riešená",
+          "check": "Odborné doklady preukazujú vhodné ochranné prvky a údržbu.",
+          "deficiency": "Rizikové prepojenie s technologickou vodou bez preverenia."
         },
         {
           "id": "3.10.04",
-          "text": "Rozvody nemajú viditeľné úniky a koróziu",
+          "text": "Sú prístupné rozvody vody bez viditeľných únikov a závažnej korózie?",
           "evidence": "Obhliadka, hlásenia",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Opraviť netesnosti a poškodenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Rozvody nemajú viditeľné úniky a koróziu",
+          "check": "Nie sú zistené aktívne úniky ani nevyriešené poškodenia.",
+          "deficiency": "Kvapkajúci spoj alebo silne skorodované potrubie."
         },
         {
           "id": "3.10.05",
-          "text": "Riziko stagnácie vody a Legionella je posúdené podľa využitia",
+          "text": "Bolo posúdené riziko stagnácie vody a baktérií Legionella?",
           "evidence": "Teploty, režim preplachovania, posúdenie",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Nastaviť hygienický režim podľa rizika a povinností.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Riziko stagnácie vody a Legionella je posúdené podľa využitia",
+          "check": "Hygienický režim zohľadňuje využitie, teploty a relevantné povinnosti.",
+          "deficiency": "Dlhodobo nepoužívaná vetva bez preplachovania."
         },
         {
           "id": "3.10.06",
-          "text": "Zásobníky TÚV a cirkulácia sú udržiavané",
+          "text": "Sú zásobníky teplej vody a cirkulácia pravidelne udržiavané?",
           "evidence": "Servis, teplotné záznamy",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Preveriť prevádzku a servis.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Zásobníky TÚV a cirkulácia sú udržiavané",
+          "check": "Servis a relevantné prevádzkové záznamy pokrývajú funkciu systému.",
+          "deficiency": "Neudržiavaný zásobník alebo nefunkčná cirkulácia."
         },
         {
           "id": "3.10.07",
-          "text": "Kanalizácia a čerpacie stanice sú funkčné",
+          "text": "Je kanalizácia vrátane čerpacích staníc funkčná?",
           "evidence": "Servis, záznamy porúch",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Zabezpečiť čistenie a servis.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Kanalizácia a čerpacie stanice sú funkčné",
+          "check": "Servis a história porúch dokladajú udržiavaný systém.",
+          "deficiency": "Opakované pretekanie alebo porucha čerpadla bez nápravy."
         },
         {
           "id": "3.10.08",
-          "text": "Strešné vpusty a dažďové odvodnenie sú čisté a funkčné",
+          "text": "Sú strešné vpusty a dažďové odvodnenie čisté a funkčné?",
           "evidence": "Obhliadka, údržba",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Vyčistiť odvodnenie a odstrániť poruchy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Strešné vpusty a dažďové odvodnenie sú čisté a funkčné",
+          "check": "Odtoky nie sú blokované a údržba je doložená.",
+          "deficiency": "Upchatá vpusť a hromadenie vody na streche."
         },
         {
           "id": "3.10.09",
-          "text": "Odlučovače ropných látok alebo tukov majú režim údržby, ak sú zriadené",
+          "text": "Majú odlučovače tukov a ropných látok zabezpečenú údržbu, ak existujú?",
           "evidence": "Servis, doklady o odpade",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Zabezpečiť čistenie a evidenciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Odlučovače ropných látok alebo tukov majú režim údržby, ak sú zriadené",
+          "check": "Čistenie, servis a nakladanie s odpadom sú doložené.",
+          "deficiency": "Preplnený odlučovač bez servisného záznamu."
         },
         {
           "id": "3.10.10",
-          "text": "Je posúdená potreba povolení a podmienok vypúšťania",
+          "text": "Boli posúdené povolenia a podmienky vypúšťania odpadových vôd?",
           "evidence": "Zmluvy, povolenia",
           "law": "442/2002; 364/2004; 355/2007",
           "expert": "Špecialista TZB / vodohospodár",
           "measure": "Preveriť právny režim a plniť podmienky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/442/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "originalText": "Je posúdená potreba povolení a podmienok vypúšťania",
+          "check": "Právny režim a plnenie relevantných podmienok sú doložené.",
+          "deficiency": "Nedoložené vypúšťanie technologickej vody."
         }
       ]
     },
@@ -1122,66 +1476,87 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.11.01",
-          "text": "Havarijné scenáre pokrývajú relevantné ohrozenia",
+          "text": "Existujú havarijné postupy pre reálne ohrozenia budovy?",
           "evidence": "Havarijné postupy",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Doplniť scenáre požiaru, vody, plynu a výpadkov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Havarijné scenáre pokrývajú relevantné ohrozenia",
+          "check": "Postupy pokrývajú relevantné scenáre, zodpovednosti a kontaktovanie pomoci.",
+          "deficiency": "Chýba postup pri úniku plynu alebo zaplavení."
         },
         {
           "id": "3.11.02",
-          "text": "Kontaktný a eskalačný zoznam je aktuálny",
+          "text": "Sú havarijné kontakty a eskalačné postupy aktuálne?",
           "evidence": "Kontakty, pohotovosti",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Aktualizovať kontakty a dostupnosť.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Kontaktný a eskalačný zoznam je aktuálny",
+          "check": "Kontakty sú dostupné a zodpovedajú reálnej pohotovosti.",
+          "deficiency": "Neplatné číslo servisnej pohotovosti."
         },
         {
           "id": "3.11.03",
-          "text": "Hlavné uzávery a vypínače sú zakreslené",
+          "text": "Sú hlavné uzávery a vypínače vyznačené v havarijných plánoch?",
           "evidence": "Havarijný plán, označenie",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Doplniť schému a informovať obsluhu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Hlavné uzávery a vypínače sú zakreslené",
+          "check": "Plány a označenie na mieste sú zhodné a dostupné.",
+          "deficiency": "Nesprávne umiestnenie uzáveru v pláne."
         },
         {
           "id": "3.11.04",
-          "text": "Evakuačné a zhromažďovacie postupy sú koordinované s nájomcami",
+          "text": "Je evakuácia a zhromažďovanie osôb koordinované s nájomcami?",
           "evidence": "Plány, dohody",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Zosúladiť evakuáciu všetkých subjektov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Evakuačné a zhromažďovacie postupy sú koordinované s nájomcami",
+          "check": "Postupy pokrývajú všetky relevantné subjekty a priestory.",
+          "deficiency": "Nájomca nepozná miesto zhromaždenia."
         },
         {
           "id": "3.11.05",
-          "text": "Povinnosti civilnej ochrany sú posúdené podľa objektu",
+          "text": "Boli posúdené povinnosti civilnej ochrany pre tento objekt?",
           "evidence": "Dokumentácia CO, rozhodnutia",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Overiť konkrétne povinnosti a doplniť dokumentáciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Povinnosti civilnej ochrany sú posúdené podľa objektu",
+          "check": "Uplatniteľné úlohy, rozhodnutia a dokumenty sú identifikované.",
+          "deficiency": "Nejasné zodpovednosti za uloženú úlohu CO."
         },
         {
           "id": "3.11.06",
-          "text": "Havarijné cvičenia a skúšky sú plánované podľa povinností a rizika",
+          "text": "Sú plánované a vykonávané potrebné havarijné cvičenia a skúšky?",
           "evidence": "Záznamy cvičení",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Doplniť cvičenia a vyhodnotenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Havarijné cvičenia a skúšky sú plánované podľa povinností a rizika",
+          "check": "Rozsah a termíny vychádzajú z povinností a rizika, výsledky sa vyhodnocujú.",
+          "deficiency": "Povinné cvičenie bez záznamu."
         },
         {
           "id": "3.11.07",
-          "text": "Výpadok kritických služieb má postup obnovy",
+          "text": "Je pripravený postup obnovy pri výpadku kritických služieb?",
           "evidence": "BCP, servisné SLA",
           "law": "42/1994; 124/2006; 314/2001",
           "expert": "Facility / TPO / CO",
           "measure": "Definovať náhradné riešenia a postup obnovy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/1994/42/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "originalText": "Výpadok kritických služieb má postup obnovy",
+          "check": "Sú určené kritické služby, náhrady, zodpovednosti a priority obnovy.",
+          "deficiency": "Výpadok elektriny bez postupu obnovy kritických systémov."
         }
       ]
     },
@@ -1190,93 +1565,123 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.12.01",
-          "text": "Sú určení pôvodcovia a držitelia odpadov podľa zmlúv a činností",
+          "text": "Je určené, kto je pôvodca a držiteľ jednotlivých odpadov?",
           "evidence": "Zmluvy, register",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Ujasniť povinnosti správcu a nájomcov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Sú určení pôvodcovia a držitelia odpadov podľa zmlúv a činností",
+          "check": "Zodpovednosť zodpovedá skutočným činnostiam a právnym vzťahom.",
+          "deficiency": "Servisný odpad zostáva bez určeného držiteľa."
         },
         {
           "id": "3.12.02",
-          "text": "Odpadové toky sú identifikované a správne zaradené",
+          "text": "Sú odpady identifikované a zaradené správnymi kódmi a kategóriami?",
           "evidence": "Katalóg, evidencia",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Preveriť kódy a kategórie odpadu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Odpadové toky sú identifikované a správne zaradené",
+          "check": "Evidované druhy zodpovedajú skutočnému pôvodu a vlastnostiam.",
+          "deficiency": "Nebezpečný odpad zaradený medzi ostatný."
         },
         {
           "id": "3.12.03",
-          "text": "Triedený zber je zabezpečený podľa povinností a systému obce",
+          "text": "Je zabezpečený triedený zber podľa relevantných povinností?",
           "evidence": "Obhliadka, zmluvy",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Doplniť nádoby a označenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Triedený zber je zabezpečený podľa povinností a systému obce",
+          "check": "Nádoby, označenie a systém zberu pokrývajú vznikajúce odpady.",
+          "deficiency": "Zmiešavanie oddelene zbieraných odpadov."
         },
         {
           "id": "3.12.04",
-          "text": "Nebezpečný odpad je bezpečne zhromažďovaný",
+          "text": "Je nebezpečný odpad bezpečne a oddelene zhromažďovaný?",
           "evidence": "Obhliadka, označenie",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Oddeliť a zabezpečiť nebezpečný odpad.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Nebezpečný odpad je bezpečne zhromažďovaný",
+          "check": "Nádoby, označenie a zabezpečenie zodpovedajú vlastnostiam odpadu.",
+          "deficiency": "Netesná nádoba s nebezpečným odpadom."
         },
         {
           "id": "3.12.05",
-          "text": "Odovzdanie odpadu oprávneným subjektom je doložené",
+          "text": "Je odovzdávanie odpadu oprávnenému subjektu doložené?",
           "evidence": "Zmluvy, doklady",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Preveriť oprávnenia a uchovávať doklady.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Odovzdanie odpadu oprávneným subjektom je doložené",
+          "check": "Doklady umožňujú overiť druh odpadu, prevzatie a oprávnenie príjemcu.",
+          "deficiency": "Odvoz odpadu bez dokladu o prevzatí."
         },
         {
           "id": "3.12.06",
-          "text": "Evidenčné a ohlasovacie povinnosti boli posúdené",
+          "text": "Boli posúdené a splnené evidenčné a ohlasovacie povinnosti?",
           "evidence": "Evidencia, ohlásenia",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Doplniť požadovanú evidenciu a hlásenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Evidenčné a ohlasovacie povinnosti boli posúdené",
+          "check": "Evidencia a potrebné hlásenia sú kompletné podľa subjektu a odpadu.",
+          "deficiency": "Chýbajúce povinné ohlásenie."
         },
         {
           "id": "3.12.07",
-          "text": "Batérie, elektroodpad, žiarivky a servisné oleje sú riešené",
+          "text": "Sú batérie, elektroodpad, žiarivky a servisné oleje riešené samostatne podľa ich režimu?",
           "evidence": "Doklady, obhliadka",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Zabezpečiť samostatné nakladanie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Batérie, elektroodpad, žiarivky a servisné oleje sú riešené",
+          "check": "Zber a odovzdanie zohľadňujú konkrétny druh a riziko.",
+          "deficiency": "Žiarivky rozbité v zmesovom odpade."
         },
         {
           "id": "3.12.08",
-          "text": "Sklady chemikálií a olejov majú primeranú ochranu pred únikom",
+          "text": "Sú chemikálie a oleje zabezpečené proti úniku podľa rizika?",
           "evidence": "KBÚ, záchytné prvky",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Doplniť sekundárne záchyty a havarijné prostriedky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Sklady chemikálií a olejov majú primeranú ochranu pred únikom",
+          "check": "Skladovanie a záchytné prvky zodpovedajú látkam, množstvu a podmienkam.",
+          "deficiency": "Nádoba s olejom nad nechránenou kanalizačnou vpusťou."
         },
         {
           "id": "3.12.09",
-          "text": "Povinnosti ochrany ovzdušia pre zdroje sú posúdené",
+          "text": "Boli posúdené povinnosti ochrany ovzdušia pre zdroje v objekte?",
           "evidence": "Register zdrojov, povolenia",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Preveriť kategorizáciu zdrojov a podmienky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Povinnosti ochrany ovzdušia pre zdroje sú posúdené",
+          "check": "Zdroje sú identifikované a relevantné povolenia a podmienky plnené.",
+          "deficiency": "Kotol bez preverenia kategorizácie zdroja."
         },
         {
           "id": "3.12.10",
-          "text": "Environmentálne havárie majú postup reakcie",
+          "text": "Existuje postup pri environmentálnej havárii?",
           "evidence": "Havarijné pokyny, sorbenty",
           "law": "79/2015; 364/2004; predpisy podľa zdrojov",
           "expert": "Environmentálny špecialista",
           "measure": "Doplniť postup, vybavenie a školenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2015/79/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/364/",
+          "originalText": "Environmentálne havárie majú postup reakcie",
+          "check": "Osoby poznajú postup, kontakty a vhodné prostriedky na reakciu.",
+          "deficiency": "Únik oleja bez dostupných havarijných prostriedkov."
         }
       ]
     },
@@ -1285,66 +1690,87 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.13.01",
-          "text": "Všetky komíny, dymovody a spotrebiče sú identifikované",
+          "text": "Sú všetky komíny, dymovody a pripojené spotrebiče evidované?",
           "evidence": "Register, projekt",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Doplniť druh paliva, výkon a typ spalinovej cesty.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Všetky komíny, dymovody a spotrebiče sú identifikované",
+          "check": "Identifikácia, palivo, výkon a typ spalinovej cesty umožňujú určiť požiadavky.",
+          "deficiency": "Spotrebič bez priradenej spalinovej cesty."
         },
         {
           "id": "3.13.02",
-          "text": "Lehoty čistenia a kontrol sú určené podľa konkrétneho zariadenia",
+          "text": "Sú správne určené lehoty čistenia a kontrol komínov?",
           "evidence": "Register, potvrdenia",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Určiť správne lehoty podľa vyhlášky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Lehoty čistenia a kontrol sú určené podľa konkrétneho zariadenia",
+          "check": "Lehoty vychádzajú z konkrétneho spotrebiča, paliva a právneho režimu.",
+          "deficiency": "Rovnaká lehota použitá bez posúdenia pre všetky komíny."
         },
         {
           "id": "3.13.03",
-          "text": "Kontroly a čistenie sú doložené",
+          "text": "Sú vykonané čistenia a kontroly preukázateľne doložené?",
           "evidence": "Potvrdenia, záznamy",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Zabezpečiť chýbajúce kontroly a čistenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Kontroly a čistenie sú doložené",
+          "check": "Potvrdenia identifikujú zariadenie, dátum a výsledok a zodpovedajú lehote.",
+          "deficiency": "Chýba potvrdenie o poslednej kontrole."
         },
         {
           "id": "3.13.04",
-          "text": "Odborné preskúšanie je doložené v prípadoch, keď sa vyžaduje",
+          "text": "Je doložené odborné preskúšanie komína v prípadoch, keď sa vyžaduje?",
           "evidence": "Doklad o preskúšaní",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Zabezpečiť preskúšanie odborne spôsobilou osobou.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Odborné preskúšanie je doložené v prípadoch, keď sa vyžaduje",
+          "check": "Doklad zodpovedá konkrétnej spalinovej ceste a dôvodu preskúšania.",
+          "deficiency": "Zmena spotrebiča bez preverenia potreby preskúšania."
         },
         {
           "id": "3.13.05",
-          "text": "Prístup ku kontrolným a čistiacim otvorom je bezpečný",
+          "text": "Je prístup k čistiacim a kontrolným otvorom bezpečný?",
           "evidence": "Obhliadka",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Uvoľniť prístup a zabezpečiť bezpečnú obsluhu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Prístup ku kontrolným a čistiacim otvorom je bezpečný",
+          "check": "Otvor je prístupný odbornej osobe bez nebezpečnej improvizácie.",
+          "deficiency": "Zakrytý čistiaci otvor."
         },
         {
           "id": "3.13.06",
-          "text": "Vizuálny stav bez známok úniku spalín, korózie či poškodenia",
+          "text": "Sú prístupné časti spalinovej cesty bez viditeľného poškodenia alebo známok úniku spalín?",
           "evidence": "Obhliadka prístupných častí",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Pri podozrení zabezpečiť bezodkladné odborné posúdenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Vizuálny stav bez známok úniku spalín, korózie či poškodenia",
+          "check": "Vizuálna kontrola neukazuje podozrivé stopy; podozrenie sa bezodkladne odborne preveruje.",
+          "deficiency": "Sadzové stopy pri netesnom spoji."
         },
         {
           "id": "3.13.07",
-          "text": "Zmeny spotrebičov a spalinových ciest sú zdokumentované",
+          "text": "Sú zmeny spotrebičov a spalinových ciest zdokumentované a odborne posúdené?",
           "evidence": "Servisné doklady, projekt",
           "law": "314/2001; 401/2007",
           "expert": "Kominár / revízny technik komínov",
           "measure": "Preveriť súlad zmien a potrebu preskúšania.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/401/",
+          "originalText": "Zmeny spotrebičov a spalinových ciest sú zdokumentované",
+          "check": "Doklady preukazujú vhodnosť zmeny a splnenie potrebných skúšok.",
+          "deficiency": "Nový spotrebič pripojený bez preverenia vhodnosti komína."
         }
       ]
     },
@@ -1353,66 +1779,87 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.14.01",
-          "text": "Bezbariérové prístupy a trasy zodpovedajú schválenému riešeniu",
+          "text": "Sú bezbariérové vstupy a trasy použiteľné podľa schváleného riešenia?",
           "evidence": "Projekt, obhliadka",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Preveriť prístupnosť a odstrániť prekážky.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Bezbariérové prístupy a trasy zodpovedajú schválenému riešeniu",
+          "check": "Prístup nie je blokovaný a prvky zodpovedajú určenému riešeniu.",
+          "deficiency": "Rampa zastavaná nábytkom."
         },
         {
           "id": "3.14.02",
-          "text": "Prístupné WC a ovládacie prvky sú použiteľné",
+          "text": "Sú prístupné toalety a ovládacie prvky funkčné a použiteľné?",
           "evidence": "Obhliadka, projekt",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Obnoviť funkčnosť a prístupnosť.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Prístupné WC a ovládacie prvky sú použiteľné",
+          "check": "Priestor a prvky umožňujú zamýšľané používanie.",
+          "deficiency": "Bezbariérové WC slúži ako sklad."
         },
         {
           "id": "3.14.03",
-          "text": "Pohyb chodcov a vozidiel v garážach je bezpečne organizovaný",
+          "text": "Je pohyb vozidiel a chodcov v garáži bezpečne organizovaný?",
           "evidence": "Dopravný režim, obhliadka",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Upraviť značenie, viditeľnosť a trasy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Pohyb chodcov a vozidiel v garážach je bezpečne organizovaný",
+          "check": "Trasy, výhľad, značenie a dopravný režim primerane riešia kolízne miesta.",
+          "deficiency": "Neoznačené neprehľadné kríženie chodcov s vozidlami."
         },
         {
           "id": "3.14.04",
-          "text": "Rampy, brány a závory majú funkčné ochrany",
+          "text": "Majú rampy, brány a závory funkčné ochranné prvky?",
           "evidence": "Servis, obhliadka",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Zabezpečiť odbornú kontrolu ochranných prvkov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Rampy, brány a závory majú funkčné ochrany",
+          "check": "Servis a odborné skúšky potvrdzujú relevantné ochrany.",
+          "deficiency": "Poškodená fotobunka alebo ochranná lišta."
         },
         {
           "id": "3.14.05",
-          "text": "Vonkajšie chodníky a parkoviská bez nebezpečných poškodení",
+          "text": "Sú vonkajšie chodníky a parkoviská bez nebezpečných poškodení?",
           "evidence": "Obhliadka",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Opraviť výtlky a nerovnosti.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Vonkajšie chodníky a parkoviská bez nebezpečných poškodení",
+          "check": "Kontrolované trasy sú bezpečne priechodné a závady riešené.",
+          "deficiency": "Hlboký výtlk na pešej trase."
         },
         {
           "id": "3.14.06",
-          "text": "Zimná údržba má určený rozsah a zodpovednosť",
+          "text": "Je určená zodpovednosť a rozsah zimnej údržby?",
           "evidence": "Plán, zmluva, záznamy",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Doplniť postup a kontrolu zimnej údržby.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Zimná údržba má určený rozsah a zodpovednosť",
+          "check": "Plán pokrýva kritické trasy, reakcie a kontrolu vykonania.",
+          "deficiency": "Neošetrený zľadovatený vstup."
         },
         {
           "id": "3.14.07",
-          "text": "Vonkajšie osvetlenie a orientačné značenie sú funkčné",
+          "text": "Sú vonkajšie osvetlenie a orientačné značky funkčné?",
           "evidence": "Obhliadka, servis",
           "law": "25/2025; 124/2006; NV 391/2006; projekt",
           "expert": "Facility / stavebný špecialista",
           "measure": "Opraviť osvetlenie a značenie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2025/25/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "originalText": "Vonkajšie osvetlenie a orientačné značenie sú funkčné",
+          "check": "Určené trasy a miesta sú primerane osvetlené a značené.",
+          "deficiency": "Nefunkčné osvetlenie schodov pri vstupe."
         }
       ]
     },
@@ -1421,66 +1868,87 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.15.01",
-          "text": "Prístupové oprávnenia sa aktualizujú pri zmene nájomcu alebo osoby",
+          "text": "Aktualizujú sa prístupové práva pri odchode osoby alebo nájomcu?",
           "evidence": "Register prístupov",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Zaviesť revíziu oprávnení.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "Prístupové oprávnenia sa aktualizujú pri zmene nájomcu alebo osoby",
+          "check": "Oprávnenia sa odoberajú a pravidelne preverujú.",
+          "deficiency": "Aktívna karta bývalého pracovníka."
         },
         {
           "id": "3.15.02",
-          "text": "Návštevy a servisné vstupy majú definovaný režim",
+          "text": "Existuje jasný režim vstupu návštev a servisných osôb?",
           "evidence": "Návštevný poriadok",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Doplniť evidenciu a pravidlá prístupu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "Návštevy a servisné vstupy majú definovaný režim",
+          "check": "Návštevy sa riadia podľa rizika a pravidiel objektu.",
+          "deficiency": "Neohlásený servis má voľný prístup do strojovne."
         },
         {
           "id": "3.15.03",
-          "text": "CCTV má posúdený právny základ a dobu uchovávania",
+          "text": "Je pri kamerovom systéme posúdená zákonnosť, informovanie a doba uchovávania?",
           "evidence": "Dokumentácia GDPR",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Preveriť zákonnosť, informovanie a minimalizáciu.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "CCTV má posúdený právny základ a dobu uchovávania",
+          "check": "Dokumentácia zodpovedá reálnemu monitorovaniu a účelu.",
+          "deficiency": "Kamery snímajú priestor bez posúdenia alebo informovania."
         },
         {
           "id": "3.15.04",
-          "text": "Serverovne a kritické technické priestory majú kontrolovaný vstup",
+          "text": "Sú serverovne a kritické technické miestnosti chránené pred neoprávneným vstupom?",
           "evidence": "Prístupový režim, logy",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Obmedziť prístupy a evidovať vstupy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "Serverovne a kritické technické priestory majú kontrolovaný vstup",
+          "check": "Vstupy sú riadené a oprávnenia zodpovedajú potrebám.",
+          "deficiency": "Voľne dostupný kľúč od serverovne."
         },
         {
           "id": "3.15.05",
-          "text": "BMS a kritické systémy majú riadené používateľské účty",
+          "text": "Sú používateľské účty BMS a kritických systémov riadené?",
           "evidence": "Pravidlá IT, register účtov",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Zabezpečiť individuálne účty a revíziu prístupov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "BMS a kritické systémy majú riadené používateľské účty",
+          "check": "Prístupy sú individuálne alebo primerane kontrolované, rozsah a odoberanie sú stanovené.",
+          "deficiency": "Zdieľaný neaktualizovaný administrátorský účet."
         },
         {
           "id": "3.15.06",
-          "text": "Zálohy nastavení a obnoviteľnosť systémov sú zabezpečené",
+          "text": "Sú nastavenia kritických systémov zálohované a obnova overovaná?",
           "evidence": "Záznam záloh a testov",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Zaviesť testovanie obnovy.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "Zálohy nastavení a obnoviteľnosť systémov sú zabezpečené",
+          "check": "Zálohy a skúšky obnovy zodpovedajú kritickosti a sú zdokumentované.",
+          "deficiency": "Záloha existuje, ale nie je overené, či sa dá obnoviť."
         },
         {
           "id": "3.15.07",
-          "text": "Poruchy kritických systémov majú reakčný postup",
+          "text": "Je stanovený postup reakcie na poruchy kritických systémov?",
           "evidence": "SLA, eskalácie",
           "law": "GDPR a 18/2018 pri osobných údajoch; zmluvy; dobrá prax",
           "expert": "Facility / SBS / IT",
           "measure": "Stanoviť reakčné časy a náhradné riešenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2018/18/",
+          "originalText": "Poruchy kritických systémov majú reakčný postup",
+          "check": "Sú určené reakčné časy, eskalácia a náhradné opatrenia.",
+          "deficiency": "Závažná porucha bez kontaktu na pohotovosť."
         }
       ]
     },
@@ -1489,57 +1957,75 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.16.01",
-          "text": "Dodávatelia preukazujú potrebné oprávnenia a kvalifikáciu",
+          "text": "Preukazujú dodávatelia oprávnenia a kvalifikáciu pred začatím prác?",
           "evidence": "Oprávnenia, preukazy",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Preverovať doklady pred začatím prác.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Dodávatelia preukazujú potrebné oprávnenia a kvalifikáciu",
+          "check": "Doklady zodpovedajú činnosti a konkrétnemu zariadeniu.",
+          "deficiency": "Servis VTZ bez overenia príslušného oprávnenia."
         },
         {
           "id": "3.16.02",
-          "text": "Dodávatelia sú informovaní o rizikách a pravidlách objektu",
+          "text": "Sú dodávatelia preukázateľne informovaní o rizikách objektu?",
           "evidence": "Záznam oboznámenia",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Zaviesť preukázateľné oboznamovanie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Dodávatelia sú informovaní o rizikách a pravidlách objektu",
+          "check": "Záznam pokrýva relevantné riziká a bezpečnostné pravidlá.",
+          "deficiency": "Dodávateľ nepozná únikové trasy ani miestne obmedzenia."
         },
         {
           "id": "3.16.03",
-          "text": "Rizikové práce majú povoľovací režim podľa rizika",
+          "text": "Je pri rizikových prácach zavedený primeraný povoľovací režim?",
           "evidence": "Povolenia, postupy",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Zaviesť kontrolované povoľovanie prác.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Rizikové práce majú povoľovací režim podľa rizika",
+          "check": "Rozsah práce, podmienky, zabezpečenie a ukončenie sú kontrolované podľa rizika.",
+          "deficiency": "Práca v rizikovom priestore bez koordinácie."
         },
         {
           "id": "3.16.04",
-          "text": "Práce so zvýšeným nebezpečenstvom vzniku požiaru sú riadené",
+          "text": "Sú práce so zvýšeným nebezpečenstvom vzniku požiaru riadené?",
           "evidence": "Písomné pokyny, záznamy",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Zabezpečiť požadované protipožiarne opatrenia.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Práce so zvýšeným nebezpečenstvom vzniku požiaru sú riadené",
+          "check": "Sú zabezpečené požadované pokyny, opatrenia a dohľad podľa druhu práce.",
+          "deficiency": "Zváranie pri horľavinách bez príslušných opatrení."
         },
         {
           "id": "3.16.05",
-          "text": "Odstavenie ochranných systémov má schválený režim",
+          "text": "Je odstavenie ochranných systémov schválené a kompenzované?",
           "evidence": "Povolenia, náhradné opatrenia",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Zaviesť schvaľovanie a kontrolu obnovenia funkcie.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Odstavenie ochranných systémov má schválený režim",
+          "check": "Odstavenie má rozsah, dobu, náhradné opatrenia a potvrdenú obnovu.",
+          "deficiency": "Vypnutá EPS bez náhradných opatrení."
         },
         {
           "id": "3.16.06",
-          "text": "Po ukončení prác sa odovzdáva dokumentácia a bezpečný stav",
+          "text": "Overuje sa bezpečný stav a dokumentácia po dokončení servisných prác?",
           "evidence": "Preberacie protokoly",
           "law": "124/2006; 314/2001; 508/2009 podľa činnosti",
           "expert": "BT / TPO / Facility",
           "measure": "Zaviesť kontrolu odovzdania a aktualizáciu dokladov.",
-          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/"
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "originalText": "Po ukončení prác sa odovzdáva dokumentácia a bezpečný stav",
+          "check": "Odovzdanie potvrdzuje funkciu, obnovenie ochrán a potrebné doklady.",
+          "deficiency": "Po servise zostalo odstránené krytie zariadenia."
         }
       ]
     },
@@ -1548,57 +2034,75 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.17.01",
-          "text": "Každé kritické zariadenie má určenú preventívnu údržbu",
+          "text": "Má každé kritické zariadenie určený plán preventívnej údržby?",
           "evidence": "CMMS, plány údržby",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Doplniť úlohy a servisné intervaly.",
-          "links": ""
+          "links": "",
+          "originalText": "Každé kritické zariadenie má určenú preventívnu údržbu",
+          "check": "Úlohy a intervaly zohľadňujú výrobcu, povinnosti a riziko.",
+          "deficiency": "Kritické čerpadlo bez údržbového plánu."
         },
         {
           "id": "3.17.02",
-          "text": "Sleduje sa poruchovosť a opakované závady",
+          "text": "Vyhodnocuje sa poruchovosť a opakujúce sa závady?",
           "evidence": "História porúch",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Analyzovať príčiny a stanoviť preventívne opatrenia.",
-          "links": ""
+          "links": "",
+          "originalText": "Sleduje sa poruchovosť a opakované závady",
+          "check": "História umožňuje identifikovať príčiny a prijaté opatrenia.",
+          "deficiency": "Opakované poruchy riešené iba resetovaním."
         },
         {
           "id": "3.17.03",
-          "text": "Technológie s ukončenou podporou sú identifikované",
+          "text": "Sú identifikované technológie bez podpory alebo dostupných dielov?",
           "evidence": "Vek, dostupnosť dielov",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Vypracovať plán obnovy a náhrady.",
-          "links": ""
+          "links": "",
+          "originalText": "Technológie s ukončenou podporou sú identifikované",
+          "check": "Existuje prehľad a plán náhrady podľa kritickosti.",
+          "deficiency": "Nedostupný diel kritického systému bez plánu."
         },
         {
           "id": "3.17.04",
-          "text": "Kritické náhradné diely sú posúdené",
+          "text": "Boli posúdené potrebné zásoby kritických náhradných dielov?",
           "evidence": "Zoznam dielov, dodacie lehoty",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Stanoviť minimálne zásoby podľa kritickosti.",
-          "links": ""
+          "links": "",
+          "originalText": "Kritické náhradné diely sú posúdené",
+          "check": "Rozhodnutia vychádzajú z dopadu poruchy a dodacej lehoty.",
+          "deficiency": "Dlhá dodacia lehota kritického dielu bez náhrady."
         },
         {
           "id": "3.17.05",
-          "text": "Je dostupný viacročný plán obnovy majetku",
+          "text": "Má vlastník viacročný plán obnovy technológií a stavebných prvkov?",
           "evidence": "CAPEX plán",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Stanoviť priority a odhady po odbornom posúdení.",
-          "links": ""
+          "links": "",
+          "originalText": "Je dostupný viacročný plán obnovy majetku",
+          "check": "Plán zahŕňa stav, priority a orientačné investičné náklady.",
+          "deficiency": "Zariadenie na konci životnosti bez plánu výmeny."
         },
         {
           "id": "3.17.06",
-          "text": "Sú oddelené zákonné nápravné opatrenia a optimalizačné investície",
+          "text": "Sú povinné nápravy oddelené od dobrovoľných optimalizačných investícií?",
           "evidence": "Plán nápravy, rozpočet",
           "law": "Dobrá prax; výrobca; servisné zmluvy",
           "expert": "Facility / odboroví špecialisti",
           "measure": "Rozlíšiť povinné zásahy a zlepšenia.",
-          "links": ""
+          "links": "",
+          "originalText": "Sú oddelené zákonné nápravné opatrenia a optimalizačné investície",
+          "check": "Rozpočet a plán označujú zákonné nápravy samostatne.",
+          "deficiency": "Povinná oprava odložená ako voliteľné zlepšenie."
         }
       ]
     },
@@ -1607,66 +2111,87 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "questions": [
         {
           "id": "3.18.01",
-          "text": "Fotovoltika a batériové úložisko majú dokumentáciu a kontroly, ak existujú",
+          "text": "Majú fotovoltika a batériové úložisko aktuálne doklady a kontroly, ak existujú?",
           "evidence": "Projekt, servis, revízie",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Preveriť odborné kontroly a havarijné rozhrania.",
-          "links": ""
+          "links": "",
+          "originalText": "Fotovoltika a batériové úložisko majú dokumentáciu a kontroly, ak existujú",
+          "check": "Dokumentácia, odborné kontroly a havarijné väzby zodpovedajú systému.",
+          "deficiency": "Nezdokumentované rozšírenie batérií alebo chýbajúca kontrola."
         },
         {
           "id": "3.18.02",
-          "text": "Gastroprevádzka má určené hygienické a požiarne povinnosti, ak existuje",
+          "text": "Sú pri gastroprevádzke určené hygienické a protipožiarne povinnosti, ak existuje?",
           "evidence": "Doklady prevádzkovateľa, servis",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Preveriť povinnosti a rozhranie so správcom.",
-          "links": ""
+          "links": "",
+          "originalText": "Gastroprevádzka má určené hygienické a požiarne povinnosti, ak existuje",
+          "check": "Prevádzkovateľ a správca majú jasné rozhranie a potrebné doklady.",
+          "deficiency": "Neudržiavaný tukový filter alebo neurčená zodpovednosť."
         },
         {
           "id": "3.18.03",
-          "text": "Automatické dvere a brány majú doklady o údržbe a bezpečnosti",
+          "text": "Majú automatické dvere a brány doložené bezpečnostné kontroly a servis?",
           "evidence": "Návody, servis, skúšky",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Zabezpečiť servis a funkčné kontroly.",
-          "links": ""
+          "links": "",
+          "originalText": "Automatické dvere a brány majú doklady o údržbe a bezpečnosti",
+          "check": "Doklady a funkčné skúšky pokrývajú ochranné prvky podľa zariadenia.",
+          "deficiency": "Dvere nezastavia pri prekážke podľa určeného režimu."
         },
         {
           "id": "3.18.04",
-          "text": "Strešné kotviace systémy a fasádne čistiace zariadenia majú doklady",
+          "text": "Sú strešné kotviace systémy a fasádne čistiace zariadenia evidované a kontrolované?",
           "evidence": "Register, návody, prehliadky",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Zabezpečiť odbornú kontrolu a bezpečný režim.",
-          "links": ""
+          "links": "",
+          "originalText": "Strešné kotviace systémy a fasádne čistiace zariadenia majú doklady",
+          "check": "Doklady, návody a kontroly zodpovedajú zariadeniu a spôsobu používania.",
+          "deficiency": "Kotviaci bod bez identifikácie a dokladov."
         },
         {
           "id": "3.18.05",
-          "text": "Pri rekonštrukcii je posúdené riziko azbestu a iných nebezpečných materiálov",
+          "text": "Posudzuje sa pred rekonštrukciou riziko azbestu a iných nebezpečných materiálov?",
           "evidence": "Stavebná história, odborný prieskum",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Pred zásahom zabezpečiť odborný prieskum podľa rizika.",
-          "links": ""
+          "links": "",
+          "originalText": "Pri rekonštrukcii je posúdené riziko azbestu a iných nebezpečných materiálov",
+          "check": "História a prípadný odborný prieskum predchádzajú zásahu podľa rizika.",
+          "deficiency": "Rozoberanie podozrivého materiálu bez odborného preverenia."
         },
         {
           "id": "3.18.06",
-          "text": "Rizikové priestory s možnou výbušnou atmosférou sú identifikované, ak relevantné",
+          "text": "Boli identifikované priestory s možnou výbušnou atmosférou, ak je riziko relevantné?",
           "evidence": "Posúdenie, dokumentácia",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Preveriť potrebu klasifikácie a ochranných opatrení.",
-          "links": ""
+          "links": "",
+          "originalText": "Rizikové priestory s možnou výbušnou atmosférou sú identifikované, ak relevantné",
+          "check": "Posúdenie zahŕňa zdroje, podmienky a potrebné ochranné opatrenia.",
+          "deficiency": "Horľavé pary v technickom priestore bez posúdenia."
         },
         {
           "id": "3.18.07",
-          "text": "Chladiace veže alebo zvlhčovače majú hygienický režim, ak existujú",
+          "text": "Majú chladiace veže a zvlhčovače hygienický režim, ak existujú?",
           "evidence": "Servis, posúdenie rizika",
           "law": "Podľa uplatniteľnosti; projekt; výrobca",
           "expert": "Podľa technológie / odboru",
           "measure": "Nastaviť čistenie a kontrolu podľa rizika.",
-          "links": ""
+          "links": "",
+          "originalText": "Chladiace veže alebo zvlhčovače majú hygienický režim, ak existujú",
+          "check": "Čistenie, servis a posúdenie mikrobiologického rizika zodpovedajú systému.",
+          "deficiency": "Stagnujúca voda alebo neudržiavaný zvlhčovač."
         }
       ]
     }
