@@ -3,7 +3,7 @@ const CACHE = 'bozp-stanislav-offline-v5-unilabs';
 const APP = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', APP).href;
 const ASSETS = [
-  'manifest.webmanifest', 'pifox-brand.png', 'pifox-unilabs-data.js', 'pifox-unilabs.js', 'pifox-unilabs.css'
+  'manifest.webmanifest', 'pifox-brand.png', 'pifox-unilabs-data.js', 'pifox-unilabs.js', 'pifox-unilabs.css', 'pifox-facility-data.js', 'pifox-facility-audit.js'
 ].map(path => new URL(path, APP).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(async cache => {
