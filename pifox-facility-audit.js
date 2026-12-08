@@ -12,7 +12,7 @@ const valid=v=>Number.isInteger(Number(v))&&Number(v)>=1&&Number(v)<=5;
 const risk=x=>deficient(effective(x))&&valid(x?.probability)&&valid(x?.severity)?Number(x.probability)*Number(x.severity):null;
 const priority=x=>effective(x)==='critical'?'P1':risk(x)==null?'':risk(x)>=20?'P1':risk(x)>=12?'P2':risk(x)>=6?'P3':'P4';
 const h=esc;
-const btn=(txt,fn,cls='secondary')=>'<button type="button" class="btn '+cls+'" onclick="'+fn+'">'+h(txt)+'</button>';
+const btn=(txt,fn,cls='secondary')=>'<button type="button" class="btn '+cls+'" onclick="'+h(fn)+'">'+h(txt)+'</button>';
 const aCurrent=()=>{const a=audit();return a?.templateId===ID?a:null};
 const ensure=a=>a.facility??={meta:{},documents:{},assets:[],investments:[]};
 function activeQ(){return Q[state.index]}
