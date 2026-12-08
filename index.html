@@ -418,7 +418,7 @@ async function createAuditPDF(report){
    }
    if(line){space(size*1.5);font(size,bold);ctx.fillText(line,M+indent,y);y+=size*1.5}
  }
- async function drawImage(el){try{let img=new Image();img.src=el.currentSrc||el.src;await (img.decode?img.decode():new Promise((r,j)=>{img.onload=r;img.onerror=j}));let w=Math.min(520,RIGHT-M),h=w*img.naturalHeight/img.naturalWidth;if(h>650){w*=650/h;h=650}space(h+28);ctx.drawImage(img,M,y,w,h);y+=h+28}catch(e){text('[Fotografiu sa nepodarilo vložiť do PDF]',20)}}
+ async function drawImage(el){try{let img=new Image();img.src=el.currentSrc||el.src;await (img.decode?img.decode():new Promise((r,j)=>{img.onload=r;img.onerror=j}));const chart=el.classList.contains('fa-chart-img'),maxH=chart?820:650;let w=Math.min(chart?RIGHT-M:520,RIGHT-M),h=w*img.naturalHeight/img.naturalWidth;if(h>maxH){w*=maxH/h;h=maxH}space(h+28);ctx.drawImage(img,M,y,w,h);y+=h+28}catch(e){text('[Fotografiu sa nepodarilo vložiť do PDF]',20)}}
  // Zachovať poradie odsekov, zistení a fotografií; ignorovať ovládacie prvky.
  async function walk(el,depth=0){if(el.nodeType===3){text(el.textContent,23,false,depth?0:0);return}
    if(el.nodeType!==1)return;
@@ -898,5 +898,5 @@ render();
   });
 })();
 </script>
-<script src="pifox-facility-data.js?v=3"></script><script src="pifox-building-audits.js?v=3"></script><script src="pifox-facility-audit.js?v=3"></script>
+<script src="pifox-facility-data.js?v=4"></script><script src="pifox-building-audits.js?v=4"></script><script src="pifox-facility-audit.js?v=4"></script>
 </body></html>
