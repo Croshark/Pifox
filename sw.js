@@ -1,14 +1,33 @@
 /* BOZP Audit – Stanislav Frýželka. Independent, path-scoped offline cache. */
-const CACHE = 'bozp-stanislav-offline-v5-unilabs';
+const CACHE = 'bozp-stanislav-offline-v6-facility-guidance';
 const APP = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', APP).href;
 const ASSETS = [
-  'manifest.webmanifest', 'pifox-brand.png', 'pifox-unilabs-data.js', 'pifox-unilabs.js', 'pifox-unilabs.css', 'pifox-facility-data.js', 'pifox-facility-audit.js'
+  "manifest.webmanifest",
+  "pifox-brand.png",
+  "pifox-unilabs.css",
+  "pifox-unilabs-data.js",
+  "pifox-unilabs.js",
+  "pifox-accident-core.js",
+  "pifox-accident-exports.js",
+  "employees.js",
+  "employees-v22-12.js",
+  "pifox-modules.js",
+  "vsetkovedko-integration.js",
+  "accidents-v22-13.js",
+  "deficiency-catalog-v22-36.js",
+  "deficiency-catalog-v22-37.js",
+  "deficiency-register-v22-35.js",
+  "pifox-library-nav.js",
+  "pifox-facility-data.js?v=2",
+  "pifox-building-audits.js?v=2",
+  "pifox-facility-audit.js?v=2"
 ].map(path => new URL(path, APP).href);
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(async cache => {
-    await cache.add(INDEX);
-    await Promise.allSettled(ASSETS.map(url => cache.add(url)));
+    const required = [INDEX, ...ASSETS.filter(url => /pifox-(facility-data|building-audits|facility-audit)\.js\?v=2$/.test(url))];
+    await cache.addAll(required);
+    await Promise.allSettled(ASSETS.filter(url => !required.includes(url)).map(url => cache.add(url)));
   }).then(() => self.skipWaiting()));
 });
 self.addEventListener('activate', event => {
