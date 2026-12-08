@@ -1,9 +1,9 @@
-/* PIFOX facility audit: workbook criteria with field guidance. Stable IDs. */
+/* PIFOX facility audit: unified building, BOZP and PO checklist. Stable original question IDs. */
 window.PIFOX_FACILITY_TEMPLATE = {
   "id": "pifox-facility-360-v1",
   "name": "FACILITY AUDIT 360° – Komplexný audit administratívnej budovy",
   "category": "Komplexné audity",
-  "source": "Komplexný audit administratívnej budovy, 08.12.2026",
+  "source": "Komplexný audit administratívnej budovy, 08.12.2026 – rozšírený o BOZP a PO",
   "sections": [
     {
       "name": "K 3.1 – Riadenie budovy a zodpovednosti",
@@ -670,6 +670,282 @@ window.PIFOX_FACILITY_TEMPLATE = {
           "originalText": "Evakuácia osôb so zníženou schopnosťou pohybu je riešená",
           "check": "Postup zodpovedá PBS, prítomným osobám a dostupným prostriedkom.",
           "deficiency": "Nie je určená pomoc pre osobu, ktorá nemôže použiť schodisko."
+        },
+        {
+          "id": "PO.01.01",
+          "text": "Je zabezpečený výkon činnosti technika požiarnej ochrany v potrebnom rozsahu?",
+          "check": "Odborná spôsobilosť a výkon činností sú doložené.",
+          "evidence": "Zmluva, osvedčenie, záznamy.",
+          "deficiency": "Nie je zabezpečený potrebný výkon TPO.",
+          "measure": "Zabezpečiť odbornú činnosť v požadovanom rozsahu.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.02",
+          "text": "Sú povinnosti na úseku PO rozdelené medzi správcu a nájomcov?",
+          "check": "Zodpovednosť za dokumentáciu, kontroly a spoločné priestory je preukázateľná.",
+          "evidence": "Zmluvy, matica povinností.",
+          "deficiency": "Neurčená zodpovednosť za kontrolu hydrantov.",
+          "measure": "Určiť povinnosti v súlade s právnym režimom.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.03",
+          "text": "Sú požiarne poplachové smernice spracované, aktuálne a dostupné?",
+          "check": "Postup vyhlásenia poplachu, privolania pomoci a relevantné kontakty zodpovedajú objektu.",
+          "evidence": "Smernice, obhliadka, kontakty.",
+          "deficiency": "Neaktuálne telefónne čísla alebo nedostupné smernice.",
+          "measure": "Aktualizovať a sprístupniť smernice.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.04",
+          "text": "Sú vypracované požiarne poriadky pracovísk tam, kde sa vyžadujú?",
+          "check": "Dokumenty zodpovedajú konkrétnemu nebezpečenstvu, činnostiam a vybaveniu.",
+          "evidence": "Požiarne poriadky, identifikácia pracovísk.",
+          "deficiency": "Pracovisko so zvýšeným nebezpečenstvom bez požadovaného poriadku.",
+          "measure": "Vypracovať alebo aktualizovať poriadok.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.05",
+          "text": "Sú vypracované požiarne evakuačné plány, ak sa vyžadujú?",
+          "check": "Textové a grafické časti zodpovedajú dispozícii a organizácii evakuácie.",
+          "evidence": "Evakuačné plány, PBS, obhliadka.",
+          "deficiency": "Plán zobrazuje neexistujúce dvere.",
+          "measure": "Aktualizovať a umiestniť požadované plány.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.06",
+          "text": "Je vedená požiarna kniha s príslušnými záznamami?",
+          "check": "Záznamy pokrývajú prehliadky, nedostatky a relevantné udalosti.",
+          "evidence": "Požiarna kniha a doklady o náprave.",
+          "deficiency": "Chýbajúci záznam o preventívnej prehliadke.",
+          "measure": "Doplniť evidenciu a sledovanie nápravy.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.07",
+          "text": "Sú miesta a činnosti so zvýšeným nebezpečenstvom vzniku požiaru identifikované?",
+          "check": "Určenie vychádza zo skutočných činností, látok a priestorov.",
+          "evidence": "Dokumentácia PO, obhliadka, KBÚ.",
+          "deficiency": "Sklad horľavých kvapalín bez posúdenia.",
+          "measure": "Určiť miesta a činnosti a zabezpečiť opatrenia.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.01.08",
+          "text": "Sú zriadené a pripravené príslušné protipožiarne hliadky, ak sa vyžadujú?",
+          "check": "Hliadky majú určených členov, úlohy a odbornú prípravu podľa režimu.",
+          "evidence": "Zoznam, záznamy odbornej prípravy, pokyny.",
+          "deficiency": "Povinná hliadka bez určených členov.",
+          "measure": "Zabezpečiť hliadku a odbornú prípravu.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Organizácia a dokumentácia požiarnej ochrany"
+        },
+        {
+          "id": "PO.02.01",
+          "text": "Sú zamestnanci preukázateľne školení o ochrane pred požiarmi?",
+          "check": "Školenia pokrývajú relevantné osoby, pracoviská a lehoty.",
+          "evidence": "Osnovy a záznamy školenia.",
+          "deficiency": "Nový zamestnanec bez požadovaného školenia PO.",
+          "measure": "Zabezpečiť školenie v príslušnom rozsahu.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Školenia a pripravenosť"
+        },
+        {
+          "id": "PO.02.02",
+          "text": "Sú vedúci zamestnanci školení o svojich povinnostiach na úseku PO?",
+          "check": "Obsah a termíny zodpovedajú funkcii a príslušným požiadavkám.",
+          "evidence": "Záznamy a osnovy.",
+          "deficiency": "Vedúci nepozná povinnosti pri odstavení systému.",
+          "measure": "Doplniť školenie vedúcich.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Školenia a pripravenosť"
+        },
+        {
+          "id": "PO.02.03",
+          "text": "Je vykonávaný cvičný požiarny poplach, ak sa vyžaduje?",
+          "check": "Povinnosť je posúdená a vykonanie, priebeh a nápravy sú doložené.",
+          "evidence": "Záznam cvičenia, vyhodnotenie.",
+          "deficiency": "Povinný poplach bez záznamu.",
+          "measure": "Zorganizovať a vyhodnotiť cvičný poplach.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Školenia a pripravenosť"
+        },
+        {
+          "id": "PO.02.04",
+          "text": "Sú návštevníci a dodávatelia primerane informovaní o požiarnych pravidlách?",
+          "check": "Režim zodpovedá rizikám, prístupu a vykonávanej činnosti.",
+          "evidence": "Návštevný poriadok, pokyny a záznamy.",
+          "deficiency": "Dodávateľ nevie, ako vyhlásiť poplach.",
+          "measure": "Doplniť informovanie a koordináciu.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Školenia a pripravenosť"
+        },
+        {
+          "id": "PO.02.05",
+          "text": "Je zabezpečený príjem hlásenia o požiari podľa režimu objektu?",
+          "check": "Určené osoby alebo ohlasovňa, ak sa vyžaduje, majú dostupné pokyny a spojenie.",
+          "evidence": "Dokumentácia, kontakty, obslužný režim.",
+          "deficiency": "Nie je jasné, kto prijíma hlásenie.",
+          "measure": "Určiť režim a zabezpečiť spojenie.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Školenia a pripravenosť"
+        },
+        {
+          "id": "PO.03.01",
+          "text": "Sú horľavé kvapaliny identifikované, zaradené a bezpečne používané a skladované?",
+          "check": "Množstvá, vlastnosti a priestory zodpovedajú uplatniteľnému režimu vrátane prechodných ustanovení.",
+          "evidence": "KBÚ, evidencia množstiev, PBS, obhliadka.",
+          "deficiency": "Nadmerné množstvo horľavých kvapalín bez posúdenia.",
+          "measure": "Preveriť režim vyhlášky 38/2026 a prípadné prechodné ustanovenia a upraviť skladovanie.",
+          "law": "38/2026;314/2001",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2026/38/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.03.02",
+          "text": "Sú zákazy fajčenia a manipulácie s otvoreným ohňom dodržiavané tam, kde sú určené?",
+          "check": "Zákazy sú viditeľné a dodržiavané v relevantných priestoroch.",
+          "evidence": "Obhliadka, interné pravidlá.",
+          "deficiency": "Fajčenie v označenom rizikovom priestore.",
+          "measure": "Obnoviť značenie a presadzovať pravidlá.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.03.03",
+          "text": "Sú horľavé materiály ukladané bezpečne vzhľadom na zdroje zapálenia?",
+          "check": "Ukladanie rešpektuje podmienky výrobcu, projektu a príslušných predpisov.",
+          "evidence": "Obhliadka, pokyny, PBS.",
+          "deficiency": "Kartóny pri ohrievači alebo rozvádzači.",
+          "measure": "Odstrániť horľaviny z nebezpečného priestoru.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.03.04",
+          "text": "Sú tepelné a elektrické spotrebiče používané podľa bezpečnostných pokynov?",
+          "check": "Spotrebiče sú vhodné, nepoškodené a používané podľa určenia.",
+          "evidence": "Návody, obhliadka, servis.",
+          "deficiency": "Zakrytý ohrievač alebo poškodený spotrebič.",
+          "measure": "Vyradiť poškodený spotrebič a upraviť používanie.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.03.05",
+          "text": "Sú pri zváraní a iných rizikových prácach zabezpečené požadované protipožiarne opatrenia?",
+          "check": "Pred prácou, počas nej a po nej sa vykonávajú opatrenia podľa konkrétneho režimu.",
+          "evidence": "Písomné pokyny, záznamy, hliadka podľa potreby.",
+          "deficiency": "Práca s otvoreným ohňom bez požadovaného zabezpečenia.",
+          "measure": "Zabezpečiť príslušné opatrenia a dohľad.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.03.06",
+          "text": "Zodpovedá využitie miestností a skladovanie materiálu požiarnemu riešeniu stavby?",
+          "check": "Skutočné využitie, požiarne zaťaženie a dispozícia sú v súlade s PBS alebo odborne posúdené.",
+          "evidence": "PBS, pôdorysy, obhliadka.",
+          "deficiency": "Technická miestnosť zmenená na sklad bez posúdenia.",
+          "measure": "Preveriť zmenu so špecialistom PO.",
+          "law": "94/2004;314/2001",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prevádzka a požiarne riziká"
+        },
+        {
+          "id": "PO.04.01",
+          "text": "Sú označené uzávery médií a vypínače dôležité pre zásah?",
+          "check": "Prvky sú dostupné, identifikovateľné a zhodné s dokumentáciou.",
+          "evidence": "PBS, schémy, obhliadka.",
+          "deficiency": "Neoznačený hlavný uzáver plynu.",
+          "measure": "Doplniť označenie a zabezpečiť prístup.",
+          "law": "314/2001;121/2002;94/2004",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prístup a zásah"
+        },
+        {
+          "id": "PO.04.02",
+          "text": "Sú vnútorné zásahové cesty a požiarne výťahy zachované, ak sú predpísané?",
+          "check": "Prístup a vybavenie zodpovedajú PBS a príslušné kontroly sú doložené.",
+          "evidence": "PBS, obhliadka, protokoly.",
+          "deficiency": "Zablokovaná zásahová trasa.",
+          "measure": "Uvoľniť trasu a preveriť funkciu zariadení.",
+          "law": "94/2004;314/2001",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2004/94/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prístup a zásah"
+        },
+        {
+          "id": "PO.04.03",
+          "text": "Sú náhradné protipožiarne opatrenia pri poruche alebo odstavení zariadenia zdokumentované?",
+          "check": "Rozsah a doba odstavenia, kompenzácie a obnovenie funkcie sú riadené.",
+          "evidence": "Prevádzková kniha, pokyny, servisný protokol.",
+          "deficiency": "Vypnutá EPS bez náhradného opatrenia.",
+          "measure": "Zabezpečiť náhradné opatrenia a odbornú obnovu funkcie.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prístup a zásah"
+        },
+        {
+          "id": "PO.04.04",
+          "text": "Sú odstránené nedostatky z kontrol štátneho požiarneho dozoru?",
+          "check": "Uložené opatrenia a termíny sú sledované a náprava doložená.",
+          "evidence": "Protokoly, rozhodnutia a dôkazy nápravy.",
+          "deficiency": "Prekročený termín uloženého opatrenia.",
+          "measure": "Zabezpečiť plnenie uložených opatrení.",
+          "law": "314/2001;121/2002",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2001/314/\nhttps://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2002/121/",
+          "expert": "Technik PO / príslušný odborník",
+          "subsection": "Prístup a zásah"
         }
       ]
     },
@@ -1129,6 +1405,354 @@ window.PIFOX_FACILITY_TEMPLATE = {
           "originalText": "Pracovné úrazy a incidenty sa evidujú a analyzujú",
           "check": "Udalosti sú zaznamenané podľa povinností a opatrenia sa sledujú.",
           "deficiency": "Opakované pošmyknutia bez analýzy príčiny."
+        },
+        {
+          "id": "BOZP.01.01",
+          "text": "Je zabezpečená bezpečnostnotechnická služba v potrebnom rozsahu?",
+          "check": "Zodpovedná odborná osoba, forma zabezpečenia, rozsah činností a výstupy sú doložené.",
+          "evidence": "Zmluva, doklad odbornej spôsobilosti, správy z kontrol.",
+          "deficiency": "Nie je zabezpečená príslušná odborná služba.",
+          "measure": "Zabezpečiť BTS a určiť rozsah jej činnosti.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.01.02",
+          "text": "Sú určené povinnosti vedúcich zamestnancov v BOZP?",
+          "check": "Zodpovednosti sú priradené funkciám a vedúci ich poznajú a vykonávajú.",
+          "evidence": "Organizačný poriadok, pracovné náplne, rozhovor.",
+          "deficiency": "Vedúci nepozná svoju zodpovednosť za bezpečnosť práce.",
+          "measure": "Určiť a komunikovať povinnosti vedúcich.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.01.03",
+          "text": "Je vypracovaná koncepcia politiky BOZP a program jej realizácie, ak sa vyžaduje?",
+          "check": "Uplatniteľnosť je posúdená a požadovaný dokument obsahuje ciele a opatrenia.",
+          "evidence": "Dokument, plán, vyhodnotenie.",
+          "deficiency": "Povinný program chýba alebo sa nevyhodnocuje.",
+          "measure": "Doplniť koncepciu a program podľa uplatniteľnosti.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.01.04",
+          "text": "Sú dostupné bezpečné pracovné postupy pre vykonávané činnosti?",
+          "check": "Pravidlá vychádzajú z rizík a návodov, sú aktuálne a známe zamestnancom.",
+          "evidence": "Vnútorné predpisy, návody, rozhovor.",
+          "deficiency": "Údržba nemá bezpečný postup pri rizikovej práci.",
+          "measure": "Vypracovať a zaviesť príslušné postupy.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.01.05",
+          "text": "Je zabezpečená účasť zamestnancov na riešení BOZP?",
+          "check": "Plnia sa relevantné povinnosti zastúpenia, prerokovania a konzultácií.",
+          "evidence": "Zápisnice, doklady o zástupcoch, rozhovor.",
+          "deficiency": "Pripomienky zamestnancov k riziku nie sú riešené.",
+          "measure": "Nastaviť konzultácie a zastúpenie podľa zákona.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.01.06",
+          "text": "Sú pravidelne kontrolované pracoviská a plnenie opatrení BOZP?",
+          "check": "Kontroly pokrývajú pracoviská a zistenia majú termíny a zodpovednosti.",
+          "evidence": "Záznamy z kontrol a register nápravy.",
+          "deficiency": "Opakovaný nález bez nápravy.",
+          "measure": "Stanoviť plán kontrol a overovať účinnosť opatrení.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Organizácia a dokumentácia"
+        },
+        {
+          "id": "BOZP.02.01",
+          "text": "Sú zamestnanci preukázateľne oboznámení s BOZP pri nástupe a pri relevantnej zmene práce?",
+          "check": "Obsah zodpovedá profesii, pracovisku a rizikám, doklad zahŕňa overenie znalostí.",
+          "evidence": "Záznamy, osnovy, prezenčné listiny alebo elektronické doklady.",
+          "deficiency": "Nový zamestnanec pracuje bez preukázaného oboznámenia.",
+          "measure": "Zabezpečiť oboznámenie a overenie znalostí.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Oboznamovanie a odborná spôsobilosť"
+        },
+        {
+          "id": "BOZP.02.02",
+          "text": "Sú opakované oboznamovania BOZP vykonávané v príslušných lehotách?",
+          "check": "Vnútorný predpis a evidencia zohľadňujú zákonné aj prípadné kratšie osobitné lehoty.",
+          "evidence": "Matica školení, vnútorný predpis, záznamy.",
+          "deficiency": "Prekročená lehota oboznámenia.",
+          "measure": "Doplniť školenia a sledovanie termínov.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Oboznamovanie a odborná spôsobilosť"
+        },
+        {
+          "id": "BOZP.02.03",
+          "text": "Sú vedúci zamestnanci oboznámení s povinnosťami pre svoju riadiacu funkciu?",
+          "check": "Obsah pokrýva konkrétne riadiace povinnosti a riziká podriadených.",
+          "evidence": "Osnova a záznamy, rozhovor.",
+          "deficiency": "Vedúci absolvoval iba všeobecné školenie bez relevantného obsahu.",
+          "measure": "Doplniť oboznámenie podľa funkcie.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Oboznamovanie a odborná spôsobilosť"
+        },
+        {
+          "id": "BOZP.02.04",
+          "text": "Majú osoby vykonávajúce činnosti na VTZ potrebné doklady a poverenia?",
+          "check": "Doklad zodpovedá konkrétnemu zariadeniu, činnosti a podmienkam platnosti.",
+          "evidence": "Osvedčenia, preukazy, poverenia, evidencia.",
+          "deficiency": "Práce na elektro bez potrebnej spôsobilosti.",
+          "measure": "Zamedziť neoprávnenej činnosti a doplniť spôsobilosť.",
+          "law": "508/2009",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2009/508/",
+          "expert": "Príslušná odborne spôsobilá osoba",
+          "subsection": "Oboznamovanie a odborná spôsobilosť"
+        },
+        {
+          "id": "BOZP.02.05",
+          "text": "Je zabezpečené praktické zaškolenie pri používaní rizikových pracovných prostriedkov?",
+          "check": "Zamestnanec vie bezpečne používať prostriedok a reagovať na poruchu; doklad zodpovedá riziku.",
+          "evidence": "Návod, záznam zaškolenia, bezpečné pozorovanie.",
+          "deficiency": "Použitie zariadenia bez poznania ochranných prvkov.",
+          "measure": "Zabezpečiť preukázateľné zaškolenie.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Oboznamovanie a odborná spôsobilosť"
+        },
+        {
+          "id": "BOZP.03.01",
+          "text": "Je zabezpečená pracovná zdravotná služba v požadovanom rozsahu?",
+          "check": "Je určený spôsob zabezpečenia PZS a jej výstupy pokrývajú relevantné pracoviská.",
+          "evidence": "Zmluva, posudky, dokumentácia PZS.",
+          "deficiency": "Nie sú doložené potrebné činnosti PZS.",
+          "measure": "Zabezpečiť PZS podľa kategórie prác a povinností.",
+          "law": "355/2007",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "expert": "PZS",
+          "subsection": "Zdravotná spôsobilosť a PZS"
+        },
+        {
+          "id": "BOZP.03.02",
+          "text": "Sú práce zaradené do kategórií podľa zdravotných rizík?",
+          "check": "Kategorizácia vychádza z aktuálnych faktorov a posúdenia práce.",
+          "evidence": "Posudok o riziku, kategorizácia, rozhodnutia.",
+          "deficiency": "Zmenená technológia bez aktualizácie kategorizácie.",
+          "measure": "Aktualizovať posúdenie zdravotných rizík.",
+          "law": "355/2007",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "expert": "PZS",
+          "subsection": "Zdravotná spôsobilosť a PZS"
+        },
+        {
+          "id": "BOZP.03.03",
+          "text": "Sú vykonávané požadované lekárske preventívne prehliadky vo vzťahu k práci?",
+          "check": "Evidencia pokrýva osoby, pri ktorých sa prehliadka vyžaduje, a relevantné lehoty.",
+          "evidence": "Evidencia a závery o spôsobilosti bez nepotrebných zdravotných údajov.",
+          "deficiency": "Zamestnanec vykonáva činnosť bez požadovaného posúdenia.",
+          "measure": "Doplniť prehliadky a rešpektovať závery.",
+          "law": "355/2007",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "expert": "PZS",
+          "subsection": "Zdravotná spôsobilosť a PZS"
+        },
+        {
+          "id": "BOZP.03.04",
+          "text": "Sú zohľadnené obmedzenia práce mladistvých, tehotných a iných osobitne chránených skupín, ak sa uplatňujú?",
+          "check": "Pridelené činnosti rešpektujú zákonné obmedzenia a individuálne posúdenie.",
+          "evidence": "Posúdenie rizík, pracovné zaradenie bez citlivých detailov.",
+          "deficiency": "Pridelenie zakázanej alebo nevhodnej práce.",
+          "measure": "Upraviť pracovné zaradenie a opatrenia.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Zdravotná spôsobilosť a PZS"
+        },
+        {
+          "id": "BOZP.04.01",
+          "text": "Je vypracovaný zoznam poskytovaných OOPP podľa rizík jednotlivých činností?",
+          "check": "Zoznam určuje vhodnú ochranu podľa zvyškových rizík a podmienok práce.",
+          "evidence": "Posúdenie rizík, zoznam OOPP, technické údaje.",
+          "deficiency": "OOPP sú vybrané iba podľa ceny bez posúdenia rizika.",
+          "measure": "Aktualizovať výber OOPP.",
+          "law": "395/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/395/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "OOPP a pracovné prostriedky"
+        },
+        {
+          "id": "BOZP.04.02",
+          "text": "Je zabezpečený výdaj, používanie a výmena OOPP?",
+          "check": "Potrebné prostriedky sú bezplatne poskytované, funkčné a zamestnanci ich vedia používať.",
+          "evidence": "Výdajové záznamy, obhliadka, pokyny.",
+          "deficiency": "Poškodené rukavice sa nevymieňajú.",
+          "measure": "Zabezpečiť vhodné OOPP, výmenu a oboznámenie.",
+          "law": "395/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/395/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "OOPP a pracovné prostriedky"
+        },
+        {
+          "id": "BOZP.04.03",
+          "text": "Majú pracovné prostriedky dostupné návody a bezpečné ochranné prvky?",
+          "check": "Používané prostriedky sú vhodné pre úlohu a ochrany sú funkčné.",
+          "evidence": "Návod, evidencia údržby, bezpečná vizuálna kontrola.",
+          "deficiency": "Odstránený kryt alebo poškodený rebrík.",
+          "measure": "Vyradiť nebezpečný prostriedok a zabezpečiť nápravu.",
+          "law": "392/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/392/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "OOPP a pracovné prostriedky"
+        },
+        {
+          "id": "BOZP.04.04",
+          "text": "Sú pracovné prostriedky kontrolované a udržiavané podľa požiadaviek?",
+          "check": "Kontroly zohľadňujú výrobcu, podmienky používania a právne požiadavky.",
+          "evidence": "Kontrolné záznamy, servis, identifikácia.",
+          "deficiency": "Neidentifikované zariadenie bez stanoveného režimu kontroly.",
+          "measure": "Určiť a vykonávať príslušné kontroly.",
+          "law": "392/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/392/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "OOPP a pracovné prostriedky"
+        },
+        {
+          "id": "BOZP.04.05",
+          "text": "Boli posúdené riziká ručnej manipulácie s bremenami?",
+          "check": "Hmotnosť, frekvencia, poloha a trasy sú posúdené; riziko sa znižuje prednostne technicky.",
+          "evidence": "Posúdenie, pracovný postup, pozorovanie.",
+          "deficiency": "Prenášanie ťažkých bremien po schodoch bez pomôcok.",
+          "measure": "Upraviť manipuláciu a zabezpečiť pomôcky.",
+          "law": "281/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/281/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "OOPP a pracovné prostriedky"
+        },
+        {
+          "id": "BOZP.05.01",
+          "text": "Je monitor umiestnený tak, aby sa obmedzilo oslnenie a nevhodná poloha tela?",
+          "check": "Poloha obrazovky umožňuje komfortný pohľad a minimalizuje rušivé odrazy.",
+          "evidence": "Obhliadka pracoviska a rozhovor.",
+          "deficiency": "Monitor proti oknu s výraznými odrazmi.",
+          "measure": "Upraviť polohu a tienenie.",
+          "law": "276/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/276/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.05.02",
+          "text": "Sú kancelárske stoličky a pracovné stoly vhodné a nastaviteľné v potrebnom rozsahu?",
+          "check": "Pracovník má stabilné sedenie, dostatočný priestor a vhodné nastavenie.",
+          "evidence": "Obhliadka, ergonómia, rozhovor.",
+          "deficiency": "Poškodená stolička alebo nedostatok priestoru pre nohy.",
+          "measure": "Zabezpečiť vhodné vybavenie a nastavenie.",
+          "law": "276/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/276/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.05.03",
+          "text": "Je práca so zobrazovacou jednotkou organizovaná s potrebnými prestávkami alebo zmenami činnosti?",
+          "check": "Organizácia práce obmedzuje neprerušovanú záťaž podľa príslušných požiadaviek.",
+          "evidence": "Pracovný režim, rozhovor, vnútorné pravidlá.",
+          "deficiency": "Dlhodobá neprerušovaná práca bez organizácie prestávok.",
+          "measure": "Upraviť organizáciu práce.",
+          "law": "276/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/276/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.05.04",
+          "text": "Je zabezpečené posúdenie zraku pri práci so zobrazovacou jednotkou v požadovaných prípadoch?",
+          "check": "Zamestnávateľ pozná a plní relevantné povinnosti vrátane nápravných prostriedkov, ak sa vyžadujú.",
+          "evidence": "Postup a evidencia splnenia bez diagnóz.",
+          "deficiency": "Zamestnanec nemá prístup k požadovanému vyšetreniu.",
+          "measure": "Zabezpečiť postup podľa predpisu.",
+          "law": "276/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/276/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.05.05",
+          "text": "Sú pracovné miesta a komunikácie primerane usporiadané vzhľadom na pohyb a činnosť?",
+          "check": "Priestor je bezpečne využiteľný a osoby sa nemusia pohybovať cez prekážky.",
+          "evidence": "Obhliadka, pôdorys, obsadenosť.",
+          "deficiency": "Káble alebo nábytok obmedzujú priechod.",
+          "measure": "Upraviť dispozíciu a vedenie káblov.",
+          "law": "391/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/391/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.05.06",
+          "text": "Boli posúdené relevantné faktory psychickej pracovnej záťaže?",
+          "check": "Organizácia práce a relevantné riziká sú posúdené a podľa potreby riešené.",
+          "evidence": "Posúdenie, anonymizované podnety, opatrenia.",
+          "deficiency": "Opakované podnety na nadmernú záťaž bez posúdenia.",
+          "measure": "Preveriť pracovnú záťaž s PZS a vedením.",
+          "law": "355/2007",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2007/355/",
+          "expert": "PZS",
+          "subsection": "Administratíva a ergonómia"
+        },
+        {
+          "id": "BOZP.06.01",
+          "text": "Je určený postup hlásenia a vyšetrovania pracovných úrazov?",
+          "check": "Osoby poznajú spôsob hlásenia a zamestnávateľ plní evidenčné a oznamovacie povinnosti.",
+          "evidence": "Postup, evidencia, záznamy.",
+          "deficiency": "Úraz sa nezaevidoval alebo nevyšetril podľa povinností.",
+          "measure": "Zaviesť postup a splniť príslušné povinnosti.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Úrazy a mimoriadne udalosti"
+        },
+        {
+          "id": "BOZP.06.02",
+          "text": "Sú určené postupy pri bezprostrednom a vážnom ohrození?",
+          "check": "Pracovníci poznajú postup prerušenia práce, opustenia priestoru a privolania pomoci.",
+          "evidence": "Pokyny, školenia, rozhovor.",
+          "deficiency": "Pracovník nevie, komu hlásiť vážne ohrozenie.",
+          "measure": "Doplniť postup a informovanie.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Úrazy a mimoriadne udalosti"
+        },
+        {
+          "id": "BOZP.06.03",
+          "text": "Sú určené a vyškolené osoby na prvú pomoc a dostupné potrebné prostriedky?",
+          "check": "Počet a vybavenie zodpovedajú riziku, organizácii a obsadenosti.",
+          "evidence": "Záznam školenia, kontrola vybavenia a kontaktov.",
+          "deficiency": "Počas zmeny nie je dostupná určená osoba.",
+          "measure": "Zabezpečiť osoby, výcvik a vybavenie podľa rizika.",
+          "law": "124/2006",
+          "links": "https://www.slov-lex.sk/ezbierky/pravne-predpisy/SK/ZZ/2006/124/",
+          "expert": "Bezpečnostný technik",
+          "subsection": "Úrazy a mimoriadne udalosti"
         }
       ]
     },
@@ -2321,6 +2945,61 @@ window.PIFOX_FACILITY_TEMPLATE = {
       "id": "D25",
       "area": "Doplnkové",
       "title": "Doklady FVE, batérie, gastro, fasádne zariadenia podľa existencie"
+    },
+    {
+      "id": "B01",
+      "area": "BOZP",
+      "title": "Doklady BTS, zodpovednosti vedúcich a vnútorné predpisy"
+    },
+    {
+      "id": "B02",
+      "area": "BOZP",
+      "title": "Matica oboznamovania BOZP, odborná spôsobilosť a poverenia"
+    },
+    {
+      "id": "B03",
+      "area": "PZS",
+      "title": "Posudky o riziku, kategorizácia prác a evidencia zdravotnej spôsobilosti bez diagnóz"
+    },
+    {
+      "id": "B04",
+      "area": "OOPP",
+      "title": "Zoznam poskytovaných OOPP a doklady o výdaji, výmene a oboznámení"
+    },
+    {
+      "id": "B05",
+      "area": "Úrazy a prvá pomoc",
+      "title": "Evidencia úrazov, opatrenia, postupy pri ohrození a školenia prvej pomoci"
+    },
+    {
+      "id": "B06",
+      "area": "Ergonómia",
+      "title": "Posúdenie pracovísk so zobrazovacími jednotkami a organizácia práce"
+    },
+    {
+      "id": "P01",
+      "area": "PO",
+      "title": "Doklad odbornej spôsobilosti TPO a zmluva o zabezpečení činností"
+    },
+    {
+      "id": "P02",
+      "area": "PO",
+      "title": "Požiarne poplachové smernice, požiarne poriadky, evakuačné plány, požiarna kniha"
+    },
+    {
+      "id": "P03",
+      "area": "PO",
+      "title": "Školenia PO, odborná príprava hliadok a cvičné požiarne poplachy podľa uplatniteľnosti"
+    },
+    {
+      "id": "P04",
+      "area": "PO",
+      "title": "Evidencia horľavých kvapalín, KBÚ, práce so zvýšeným nebezpečenstvom a protipožiarne opatrenia"
+    },
+    {
+      "id": "P05",
+      "area": "PO",
+      "title": "Protokoly štátneho požiarneho dozoru a doklady o splnení opatrení"
     }
   ]
 };
