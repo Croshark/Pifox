@@ -28,7 +28,7 @@ const statusHelp={good:'Požiadavka je preukázateľne splnená.',partial:'Splne
 const docStates=['Nevyžiadané','Vyžiadané','Doručené','Overené','Chýba','Neuplatňuje sa'];
 const basisTypes=[['','— Neurčené —'],['legal','Nesúlad s právnym predpisom'],['technical','Nesúlad s projektom / technickou požiadavkou'],['recommendation','Odborné odporúčanie'],['pending','Vyžaduje overenie']];
 const basisName=v=>basisTypes.find(([k])=>k===v)?.[1]||'Neurčené';
-const hasEvidence=x=>!!String(x.finding||'').trim();
+const hasEvidence=x=>{const s=String(x.finding||'').trim();return !!s&&(t.id!=='pifox-mk-bozp-2026-v1'||!s.endsWith(':'))};
 const legalComplete=x=>x.basisType==='legal'&&!!String(x.basisRef||'').trim()&&hasEvidence(x);
 const technicalComplete=x=>x.basisType==='technical'&&!!String(x.basisRef||'').trim()&&hasEvidence(x);
 const basisPending=x=>!hasEvidence(x)||!(legalComplete(x)||technicalComplete(x)||x.basisType==='recommendation');
