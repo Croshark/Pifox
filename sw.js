@@ -1,5 +1,5 @@
 /* BOZP Audit – Stanislav Frýželka. Independent, path-scoped offline cache. */
-const CACHE = 'bozp-stanislav-offline-v11-ministry-bozp';
+const CACHE = 'bozp-stanislav-offline-v12-ministry-cloud-sync';
 const APP = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', APP).href;
 const ASSETS = [
