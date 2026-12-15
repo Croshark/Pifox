@@ -1,5 +1,5 @@
 /* BOZP Audit – Stanislav Frýželka. Independent, path-scoped offline cache. */
-const CACHE = 'bozp-stanislav-offline-v14-ministry-client-report';
+const CACHE = 'bozp-stanislav-offline-v15-ministry-clean-print';
 const APP = new URL('./', self.registration.scope);
 const INDEX = new URL('index.html', APP).href;
 const ASSETS = [
@@ -21,7 +21,7 @@ const ASSETS = [
   "pifox-library-nav.js",
   "pifox-facility-data.js?v=5",
   "pifox-building-audits.js?v=5",
-  "pifox-ministry-bozp.js?v=4",
+  "pifox-ministry-bozp.js?v=5",
   "pifox-facility-audit.js?v=7"
 ].map(path => new URL(path, APP).href);
 self.addEventListener('install', event => {
